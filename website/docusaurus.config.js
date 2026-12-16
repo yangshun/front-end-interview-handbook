@@ -1,9 +1,10 @@
 const { themes } = require('prism-react-renderer');
 
+const handbookYear = 2027;
+
 module.exports = {
-  title: 'The Official Front End Interview Handbook 2026',
-  tagline:
-    'Front end interview preparation resources for busy engineers – quiz questions, JavaScript coding questions, algorithms questions, front end system design questions and more. Updated for 2026!',
+  title: `The Official Front End Interview Handbook ${handbookYear}`,
+  tagline: `Front end interview preparation resources for busy engineers – quiz questions, JavaScript coding questions, algorithms questions, front end system design questions and more. Updated for ${handbookYear}!`,
   url: 'https://www.frontendinterviewhandbook.com',
   baseUrl: '/',
   trailingSlash: false,

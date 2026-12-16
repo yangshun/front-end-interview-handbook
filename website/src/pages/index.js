@@ -17,9 +17,7 @@ export default function Home() {
   const { siteConfig = {} } = useDocusaurusContext();
 
   return (
-    <Layout
-      title="Front end interview preparation for busy engineers"
-      description={siteConfig.tagline}>
+    <Layout description={siteConfig.tagline}>
       <div>
         <HeroSection />
         <GreatFrontEndSection />
@@ -46,7 +44,7 @@ function HeroSection() {
               className={clsx(styles.heroBannerLogo, 'margin-vert--md')}
               src={useBaseUrl('img/logo.svg')}
             />
-            <h1 className="hero__title">Front End Interview Handbook</h1>
+            <h1 className="hero__title">{siteConfig.title}</h1>
             <p className="hero__subtitle">{siteConfig.tagline}</p>
             <div className={styles.buttons}>
               <Link
