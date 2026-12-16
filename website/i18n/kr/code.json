@@ -1,0 +1,14 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "전체 {totalPages}페이지 중 {page}페이지"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "블로그 목록 페이지 탐색"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "최신 글"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "이전 글"
+  }
+}

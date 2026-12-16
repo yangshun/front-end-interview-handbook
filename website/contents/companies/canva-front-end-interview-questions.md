@@ -1,6 +1,6 @@
 ---
 title: Canva Front End Interview Questions
-sidebar_label: Canva interview questions
+sidebar_label: Canva
 ---
 
 :::info Latest version on GreatFrontEnd

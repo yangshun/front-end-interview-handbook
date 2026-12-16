@@ -1,6 +1,6 @@
 ---
 title: Rippling Front End Interview Questions
-sidebar_label: Rippling interview questions
+sidebar_label: Rippling
 description: Rippling front end interview guide with real candidate experiences. Job board UI, infinite scroll, throttling, dedupe & full-stack rounds.
 ---
 

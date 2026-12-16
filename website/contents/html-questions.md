@@ -104,7 +104,11 @@ All the above-mentioned technologies are key-value storage mechanisms on the cli
 | Capacity (per domain) | 4kb | 5MB | 5MB |
 | Accessibility | Any window | Any window | Same tab |
 
-_Note: If the user decides to clear browsing data via whatever mechanism provided by the browser, this will clear out any `cookie`, `localStorage`, or `sessionStorage` stored. It's important to keep this in mind when designing for local persistance, especially when comparing to alternatives such as server side storing in a database or similar (which of course will persist despite user actions)._
+:::note[What “forever” means here]
+
+`localStorage` has no built-in expiry date, but users can clear it along with other site data. If a draft needs to survive that, save a copy on the server.
+
+:::
 
 #### References
 

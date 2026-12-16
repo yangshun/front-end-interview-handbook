@@ -1,6 +1,6 @@
 ---
 title: Reddit Front End Interview Questions
-sidebar_label: Reddit interview questions
+sidebar_label: Reddit
 description: Reddit frontend interview experiences with JavaScript fundamentals, React timers, graph coding, forms, and trivia-app system design.
 ---
 
@@ -32,7 +32,11 @@ The elapsed-time state in [Stopwatch](https://www.greatfrontend.com/questions/us
 
 - Construct a graph from input data, then traverse it in a second part of the task.
 
-Clarify how records become nodes and edges before choosing breadth-first or depth-first traversal. Check disconnected nodes and cycles.
+:::tip[Sketch the graph before choosing a traversal]
+
+Use a small input to show which records become nodes and which relationships become edges. Include a cycle and a disconnected node, then trace your breadth-first or depth-first search by hand.
+
+:::
 
 ## System design questions
 

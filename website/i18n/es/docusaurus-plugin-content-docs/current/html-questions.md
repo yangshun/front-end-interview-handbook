@@ -92,7 +92,11 @@ Las tecnologías mencionadas anteriormente son mecanismos de almacenamiento de l
 | Capacidad (por dominio) | 4kb | 5MB | 5MB |
 | Accesibilidad | Cualquier ventana | Cualquier ventana | Misma ventana |
 
-_Nota: Si el usuario decide borrar los datos de navegación a través de cualquier mecanismo proporcionado por el navegador, esto borrará cualquier `cookie`,` localStorage` o `sessionStorage` almacenada. Es importante tener esto en cuenta al diseñar la persistencia local, especialmente cuando se compara con alternativas como el almacenamiento del lado del servidor en una base de datos o similar (que por supuesto persistirá a pesar de las acciones del usuario) ._
+:::note[Nota]
+
+Si el usuario decide borrar los datos de navegación a través de cualquier mecanismo proporcionado por el navegador, esto borrará cualquier `cookie`, `localStorage` o `sessionStorage` almacenada. Es importante tener esto en cuenta al diseñar la persistencia local, especialmente cuando se compara con alternativas como el almacenamiento del lado del servidor en una base de datos o similar (que por supuesto persistirá a pesar de las acciones del usuario).
+
+:::
 
 ###### Referencias
 

@@ -1,6 +1,6 @@
 ---
 title: OpenAI Front End Interview Questions
-sidebar_label: OpenAI interview questions
+sidebar_label: OpenAI
 description: OpenAI frontend and full-stack interview experiences with streaming React interfaces, ChatGPT Playground design, and algorithm screens.
 ---
 
@@ -25,7 +25,13 @@ An October 2025 experience included an hour of DSA and an hour of full-stack des
 - Extend the interface to accept additional requests while a response is in progress, display text one character at a time, and match a reference layout.
 - Explain why the React implementation works, including state updates, DOM behavior, and CSS text rendering.
 
-Keep received response data separate from the text currently displayed. That separation makes a streaming response and a typewriter effect easier to reason about independently. Algorithm coding also appeared in the earlier full-stack screen, so confirm that part of your schedule rather than preparing only components.
+:::tip[Separate streaming from the typing animation]
+
+Keep a buffer of the text received so far and a count of the characters visible on screen. When a chunk arrives, append it to the buffer. Let the animation advance the count at its own pace.
+
+:::
+
+Algorithm coding also appeared in the earlier full-stack screen, so confirm that part of your schedule rather than preparing only components.
 
 ## System design questions
 

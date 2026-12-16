@@ -1,0 +1,235 @@
+{
+  "algo/array-balanced-brackets": {
+    "difficulty": "easy",
+    "access": "standard"
+  },
+  "algo/array-reachable-end": { "difficulty": "medium", "access": "standard" },
+  "algo/grid-count-islands": { "difficulty": "medium", "access": "standard" },
+  "javascript/array-filter": { "difficulty": "easy", "access": "premium" },
+  "javascript/array-reduce": { "difficulty": "easy", "access": "standard" },
+  "javascript/backbone-model": { "difficulty": "hard", "access": "premium" },
+  "javascript/camel-case-keys": { "difficulty": "medium", "access": "premium" },
+  "javascript/classnames": { "difficulty": "medium", "access": "free" },
+  "javascript/corresponding-node-across-pages": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "javascript/data-selection": { "difficulty": "hard", "access": "premium" },
+  "javascript/debounce": { "difficulty": "medium", "access": "free" },
+  "javascript/deep-clone": { "difficulty": "medium", "access": "free" },
+  "javascript/event-emitter": { "difficulty": "medium", "access": "free" },
+  "javascript/flatten": { "difficulty": "medium", "access": "free" },
+  "javascript/function-bind": { "difficulty": "easy", "access": "premium" },
+  "javascript/get-elements-by-class-name": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "javascript/get-elements-by-style": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "javascript/get-elements-by-tag-name": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "javascript/html-serializer": { "difficulty": "medium", "access": "premium" },
+  "javascript/json-stringify": { "difficulty": "medium", "access": "premium" },
+  "javascript/list-format": { "difficulty": "medium", "access": "standard" },
+  "javascript/map-async-limit": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "javascript/memoize": { "difficulty": "medium", "access": "standard" },
+  "javascript/middlewares": { "difficulty": "medium", "access": "premium" },
+  "javascript/promise": { "difficulty": "medium", "access": "premium" },
+  "javascript/promise-all": { "difficulty": "medium", "access": "free" },
+  "javascript/promise-any": { "difficulty": "medium", "access": "standard" },
+  "javascript/promisify": { "difficulty": "medium", "access": "standard" },
+  "javascript/squash-object": { "difficulty": "medium", "access": "standard" },
+  "javascript/table-of-contents": { "difficulty": "hard", "access": "premium" },
+  "javascript/template-engine": { "difficulty": "medium", "access": "premium" },
+  "javascript/throttle": { "difficulty": "medium", "access": "premium" },
+  "javascript/use-interval": { "difficulty": "medium", "access": "premium" },
+  "quiz/describe-the-difference-between-a-cookie-sessionstorage-and-localstorage": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/explain-event-delegation": { "difficulty": "medium", "access": "free" },
+  "quiz/explain-how-prototypal-inheritance-works": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/explain-how-this-works-in-javascript": {
+    "difficulty": "hard",
+    "access": "free"
+  },
+  "quiz/explain-the-event-phases-in-a-browser": {
+    "difficulty": "easy",
+    "access": "free"
+  },
+  "quiz/explain-your-understanding-of-the-box-model-and-how-you-would-tell-the-browser-in-css-to-render-your-layout-in-different-box-models": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/how-does-virtual-dom-in-react-work-what-are-its-benefits-and-downsides": {
+    "difficulty": "hard",
+    "access": "free"
+  },
+  "quiz/what-are-promises-and-how-do-they-work": {
+    "difficulty": "easy",
+    "access": "free"
+  },
+  "quiz/what-are-the-advantages-and-disadvantages-of-using-ajax": {
+    "difficulty": "hard",
+    "access": "free"
+  },
+  "quiz/what-are-the-advantages-disadvantages-of-using-css-preprocessors": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/what-are-the-differences-between-variables-created-using-let-var-or-const": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/what-are-the-pros-and-cons-of-using-promises-instead-of-callbacks": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/what-is-a-closure-and-how-why-would-you-use-one": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "quiz/what-is-event-loop-what-is-the-difference-between-call-stack-and-task-queue": {
+    "difficulty": "hard",
+    "access": "free"
+  },
+  "quiz/what-is-the-dom-and-how-is-it-structured": {
+    "difficulty": "easy",
+    "access": "free"
+  },
+  "quiz/whats-the-difference-between-a-relative-fixed-absolute-and-statically-positioned-element": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "system-design/autocomplete": { "difficulty": "medium", "access": "free" },
+  "system-design/chat-application-messenger": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/collaborative-editor-google-docs": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/collaborative-spreadsheet-google-sheets": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/data-table": { "difficulty": "medium", "access": "premium" },
+  "system-design/design-drawing-tool-figma-canva": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/dropdown-menu": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/e-commerce-amazon": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/email-client-outlook": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/image-carousel": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/modal-dialog": { "difficulty": "medium", "access": "premium" },
+  "system-design/music-streaming-spotify": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/news-feed-facebook": {
+    "difficulty": "medium",
+    "access": "free"
+  },
+  "system-design/photo-sharing-instagram": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/pinterest": { "difficulty": "hard", "access": "premium" },
+  "system-design/poll-widget": { "difficulty": "medium", "access": "premium" },
+  "system-design/rich-text-editor": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/travel-booking-airbnb": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "system-design/video-conferencing-zoom": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "system-design/video-streaming-netflix": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "user-interface/accordion": { "difficulty": "easy", "access": "standard" },
+  "user-interface/data-table": { "difficulty": "medium", "access": "free" },
+  "user-interface/digital-clock": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/file-explorer": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "user-interface/generate-table": {
+    "difficulty": "easy",
+    "access": "premium"
+  },
+  "user-interface/image-carousel": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/job-board": { "difficulty": "medium", "access": "premium" },
+  "user-interface/like-button": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/modal-dialog": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "user-interface/nested-checkboxes": {
+    "difficulty": "hard",
+    "access": "premium"
+  },
+  "user-interface/progress-bars": {
+    "difficulty": "easy",
+    "access": "standard"
+  },
+  "user-interface/star-rating": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/stopwatch": { "difficulty": "medium", "access": "standard" },
+  "user-interface/tabs": { "difficulty": "medium", "access": "free" },
+  "user-interface/tic-tac-toe": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/todo-list": { "difficulty": "medium", "access": "free" },
+  "user-interface/traffic-light": { "difficulty": "medium", "access": "free" },
+  "user-interface/transfer-list": {
+    "difficulty": "medium",
+    "access": "standard"
+  },
+  "user-interface/whack-a-mole": {
+    "difficulty": "medium",
+    "access": "premium"
+  },
+  "user-interface/wordle": { "difficulty": "hard", "access": "premium" }
+}

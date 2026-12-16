@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "全{totalPages}ページ中{page}ページ目"
+  }
+}

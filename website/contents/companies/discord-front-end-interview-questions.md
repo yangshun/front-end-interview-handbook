@@ -1,6 +1,6 @@
 ---
 title: Discord Front End Interview Questions
-sidebar_label: Discord interview questions
+sidebar_label: Discord
 description: Discord front end interview guide. Build a chat app or Google Sheets clone in your own IDE, with formula logic and WebSocket considerations.
 ---
 
@@ -10,7 +10,13 @@ Find the latest version of this page on [GreatFrontEnd's Discord Front End Inter
 
 :::
 
-Discord's tech screen and onsite coding rounds are unusual: you are typically expected to scaffold a full project from scratch in your own IDE, not in a shared online editor. The two most commonly reported questions are a chat web app (tech screen) and a Google Sheets-style spreadsheet (onsite coding).
+The two most commonly reported questions are a chat web app (tech screen) and a Google Sheets-style spreadsheet (onsite coding).
+
+:::tip[Rehearse the setup in your own editor]
+
+Candidates have reported starting from an empty project in their own IDE. Practice creating the project, starting the development server, and rendering the first chat message with the clock running.
+
+:::
 
 ## User interface coding questions
 

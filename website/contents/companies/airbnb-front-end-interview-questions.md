@@ -1,6 +1,6 @@
 ---
 title: Airbnb Front End Interview Questions
-sidebar_label: Airbnb interview questions
+sidebar_label: Airbnb
 description: Airbnb frontend interview questions covering JavaScript coding, UI development, system design, and LeetCode problems with real candidate experiences.
 ---
 
@@ -15,6 +15,7 @@ Airbnb interviews have included JavaScript utilities, UI builds with successive 
 ## JavaScript coding questions
 
 - Write a simple promise.
+  - [Practice question](https://www.greatfrontend.com/questions/javascript/promise?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Implement a Backbone-style `StoreData` class with key/value pairs and change listeners. One variation included a global `change` listener and required `unset` to remove data while retaining subscriptions. Setting the attribute again should notify those listeners. [Source](https://leetcode.com/discuss/post/348436/airbnb-phone-screen-implement-storedata-p3ypb/)
   - [Practice question](https://www.greatfrontend.com/questions/javascript/backbone-model?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Paid)
 

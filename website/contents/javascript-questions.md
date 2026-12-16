@@ -459,13 +459,17 @@ However, do be aware of a potential XSS in the above approach as the contents ar
 
 Hoisting is a term used to explain the behavior of variable declarations in your code. Variables declared or initialized with the `var` keyword will have their declaration "moved" up to the top of their module/function-level scope, which we refer to as hoisting. However, only the declaration is hoisted, the assignment (if there is one), will stay where it is.
 
-Note that the declaration is not actually moved - the JavaScript engine parses the declarations during compilation and becomes aware of declarations and their scopes. It is just easier to understand this behavior by visualizing the declarations as being hoisted to the top of their scope. Let's explain with a few examples.
-
 ```js
 console.log(foo); // undefined
 var foo = 1;
 console.log(foo); // 1
 ```
+
+:::note[Why the first log prints `undefined`]
+
+The engine sets up `foo` with the value `undefined` before the first line runs. “Hoisting” describes this behavior. The assignment `foo = 1` still runs on the second line.
+
+:::
 
 Function declarations have the body hoisted while the function expressions (written in the form of variable declarations) only has the variable declaration hoisted.
 

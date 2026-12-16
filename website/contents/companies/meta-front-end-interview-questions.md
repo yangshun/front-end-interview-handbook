@@ -1,6 +1,6 @@
 ---
 title: Meta Front End Interview Questions
-sidebar_label: Meta interview questions
+sidebar_label: Meta
 description: Master Meta front end interviews with real insider tips, coding challenges, and proven strategies from successful candidates. Free expert guide.
 ---
 
@@ -20,6 +20,7 @@ Meta does not delete leaked questions from its question bank. Working through th
   - [Practice question](https://www.greatfrontend.com/questions/javascript/classnames?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)
 - Implement a `Decryption` class — focuses on managing async operations and a callback queue. The provided `decryptEncrypt(key, payload, callback)` generates a new key per call; your class must enqueue callbacks and process them in order as decryption completes. (The name is misleading — it's an async-operations question, not a security question.)
 - Find the identical DOM node in two identical trees: given a node in one tree, locate the equivalent node in the other tree by reference. Efficient solution: walk up via `parentNode`, record the path, then replay the path in the other tree (avoids touching unrelated nodes vs. DFS/BFS).
+  - [Practice question](https://www.greatfrontend.com/questions/javascript/corresponding-node-across-pages?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 
 ## User interface coding questions
 

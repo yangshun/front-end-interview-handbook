@@ -1,6 +1,6 @@
 ---
 title: Coinbase Front End Interview Questions
-sidebar_label: Coinbase interview questions
+sidebar_label: Coinbase
 description: Coinbase front end interview guide. CodeSignal OA, TypeScript-based domain and tech execution rounds with prebuilt test suites.
 ---
 

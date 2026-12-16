@@ -71,11 +71,13 @@ After you complete (or even before you start on) the question, think about these
 ### Front end best practices
 
 - Avoid writing global variables. Wrap your code within an [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE) and don't pollute the global scope.
-- What if you need to have multiple instances of this component on the page?
-  - Does your code enable you to do this?
-  - Did you use any global variables that will make it hard for you to do so?
-  - Will having multiple components on the same page affect each other? They should be independent!
 - Do you have a convenient API to instantiate independent components with configurable options? Old school jQuery UI components are good examples of doing this in a pre-React era.
+
+:::tip[Test two instances side by side]
+
+Render two tab groups on the same page. Switch tabs in one group and check that the other keeps its selection. If both change, look for shared state.
+
+:::
 
 ### Performance and scalability
 

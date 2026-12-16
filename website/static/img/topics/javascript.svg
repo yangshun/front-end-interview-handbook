@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="none">
+  <g stroke="#272339" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-9 74 78)">
+      <rect x="19" y="35" width="115" height="85" rx="9" fill="#272339"/>
+      <rect x="14" y="29" width="115" height="85" rx="9" fill="#fff"/>
+      <path d="M14 50h115"/>
+      <circle cx="25" cy="40" r="2.6" fill="#ff6487" stroke="none"/>
+      <circle cx="34" cy="40" r="2.6" fill="#ffb20c" stroke="none"/>
+      <circle cx="43" cy="40" r="2.6" fill="#30bd95" stroke="none"/>
+      <path d="M29 63h19m7 0h32m-46 12h26m9 0h27M41 87h37M29 99h15" stroke-width="5"/>
+      <path d="M29 63h19m-7 12h26m-38 24h15" stroke="#f25483" stroke-width="5"/>
+    </g>
+    <g transform="rotate(9 114 102)">
+      <rect x="87" y="78" width="54" height="54" rx="8" fill="#272339"/>
+      <rect x="84" y="74" width="54" height="54" rx="8" fill="#ffda27"/>
+      <path d="M105 97v14c0 8-9 8-11 3m33-14c-4-7-17-2-11 4 2 2 12 3 12 8 0 7-12 8-15 2" stroke-width="5"/>
+    </g>
+    <path d="m26 23-5-10m16 8 2-9m-23 19-9-4"/>
+    <path d="M142 41q0 10-9 11 9 1 9 12 1-11 10-12-9-1-10-11Z" fill="#ff6487" stroke-width="2"/>
+  </g>
+</svg>

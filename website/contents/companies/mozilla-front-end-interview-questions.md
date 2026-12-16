@@ -1,10 +1,10 @@
 ---
 title: Mozilla Front End Interview Questions
-sidebar_label: Mozilla interview questions
+sidebar_label: Mozilla
 description: Mozilla front end interview guide with practical HTML/CSS/JS coding rounds and a CSS take-home assessment.
 ---
 
-:::info Latest version on GreatFrontEnd
+:::info[Interviewing at other companies?]
 
 Find more company guides on [GreatFrontEnd](https://www.greatfrontend.com/interviews/company?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "Strona {page} z {totalPages}"
+  }
+}

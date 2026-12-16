@@ -1,6 +1,6 @@
 ---
 title: Microsoft Front End Interview Questions
-sidebar_label: Microsoft interview questions
+sidebar_label: Microsoft
 description: Microsoft coding round questions & system design interview prep. JavaScript, React, DOM concepts + real candidate experiences and insider tips.
 ---
 
@@ -39,6 +39,7 @@ Find the latest version of this page on [GreatFrontEnd's Microsoft Front End Int
 - What is the difference between `let`, `const`, and `var`?
   - [Read answer](https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)
 - What is DOM?
+  - [Read answer](https://www.greatfrontend.com/questions/quiz/what-is-the-dom-and-how-is-it-structured?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 
 ## System design questions
 

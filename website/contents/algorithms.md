@@ -15,7 +15,11 @@ Front End Engineers are also Software Engineers after all, and it's expected tha
 
 That said, companies tend to go easy on Front End Engineer candidates when it comes to algorithms questions; you most likely won't get very tough or obscure algorithm problems.
 
-Other than the common data structures like arrays, sets, and maps, trees are a commonly-encountered data structure in front end development because the DOM is a tree, so if you have to prioritize, definitely focus on being good at tree data structures and common traversal algorithms for trees, such as breadth-first search, depth-first search, and level-first traversal.
+:::tip[Practice tree traversal on the DOM]
+
+Once you're comfortable with arrays, sets, and maps, try traversing a small DOM tree. Write down the order you'd visit the elements using breadth-first search, then repeat the exercise with depth-first search.
+
+:::
 
 The [Tech Interview Handbook](https://www.techinterviewhandbook.org/algorithms/study-cheatsheet/) goes into great detail about preparing for Algorithms questions.
 

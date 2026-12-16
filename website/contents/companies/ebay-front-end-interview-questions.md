@@ -1,6 +1,6 @@
 ---
 title: eBay Front End Interview Questions
-sidebar_label: eBay interview questions
+sidebar_label: eBay
 description: eBay frontend interview experiences covering JavaScript debugging, Node.js integration, and marketplace system design.
 ---
 

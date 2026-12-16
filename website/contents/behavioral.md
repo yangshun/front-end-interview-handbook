@@ -27,6 +27,12 @@ For comprehensive behavioral interview content, [Tech Interview Handbook](https:
 
 _Source: [Preparing for your Onsite Interview at Facebook](https://www.facebook.com/careers/swe-prep-onsite)_
 
+:::tip[Make your contribution clear]
+
+After describing the team result, explain what you did and how you checked it. For example, “I added debouncing to the search box, then checked the network panel to confirm that typing a word quickly sent just one request.”
+
+:::
+
 Check out [GreatFrontEnd](https://www.greatfrontend.com?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) for its free [Behavioral Interview Playbook](https://www.greatfrontend.com/behavioral-interview-playbook?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) to learn how to approach behavioral interviews as a front end engineer. Find out about evaluation criteria at big tech, efficient strategies to prepare, and top behavioral interview questions.
 
 ## Courses

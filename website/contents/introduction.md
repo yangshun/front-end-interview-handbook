@@ -109,7 +109,11 @@ You can also try out the above mentioned question types at [GreatFrontEnd](https
 
 ## Company interview formats
 
-Through extensive research, here are the different type of formats companies ask during the technical rounds of front end interviews. If you're interviewing for front end engineering roles at certain companies, prepare accordingly!
+:::note[How to read the table]
+
+The table summarizes past interviews. Rounds can vary by team and level, so confirm which formats to expect and which tools you can use before planning your practice sessions.
+
+:::
 
 _Legend: ✅: Asked, ❌: Not asked, ⚠️: No data_
 

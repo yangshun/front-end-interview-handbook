@@ -1,6 +1,6 @@
 ---
 title: Adobe Front End Interview Questions
-sidebar_label: Adobe interview questions
+sidebar_label: Adobe
 description: Adobe Front End Interview Questions guide with real interview experiences, coding challenges, and insider tips for 2025.
 ---
 
@@ -17,6 +17,7 @@ Find the latest version of this page on [GreatFrontEnd's Adobe Front End Intervi
   - [Practice question](https://www.greatfrontend.com/questions/javascript/array-reduce?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)
 - Find the leaders in an array (every element greater than all elements to its right).
 - Implement a custom React hook that uses `setInterval`. Common gotcha: the interval double-fires unless you keep the callback in a `useRef` instead of `useState`.
+  - [Practice question](https://www.greatfrontend.com/questions/javascript/use-interval?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 
 ## User interface coding questions
 

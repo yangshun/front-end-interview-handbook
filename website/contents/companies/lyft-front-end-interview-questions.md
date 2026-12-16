@@ -1,6 +1,6 @@
 ---
 title: Lyft Front End Interview Questions
-sidebar_label: Lyft interview questions
+sidebar_label: Lyft
 description: Lyft front end interview questions with JavaScript coding challenges, UI problems, and insider tips from successful candidates.
 ---
 

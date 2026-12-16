@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 -5 176 176" fill="none">
+  <defs>
+    <path id="scroll" d="M41 19h96a12 12 0 0 1 12 12v90h24v8a12 12 0 0 1-12 12H65a12 12 0 0 1-12-12V39H29v-8a12 12 0 0 1 12-12Z"/>
+  </defs>
+  <g stroke="#272339" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-8 100 80)">
+      <use href="#scroll" x="5" y="6" fill="#272339"/>
+      <use href="#scroll" fill="#ffda27"/>
+      <path d="M41 19a12 12 0 0 1 12 12v8H29v-8a12 12 0 0 1 12-12ZM65 141a12 12 0 0 0 12-12v-8h96v8a12 12 0 0 1-12 12Z" fill="#ffae21"/>
+      <path d="M93 52v25c0 14-16 16-21 6m57-27c-6-8-21-5-21 5 0 11 22 6 22 17 0 11-17 14-23 6" stroke-width="10.5"/>
+    </g>
+    <path d="M170 23q1 14 13 15-12 2-13 16-1-14-13-16 12-1 13-15Z" fill="#6bdeb7" stroke-width="5"/>
+    <path d="M32 86q1 12 12 13-11 2-12 14-1-12-12-14 11-1 12-13Z" fill="#ff6487" stroke-width="5"/>
+  </g>
+</svg>

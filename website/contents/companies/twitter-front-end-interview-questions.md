@@ -1,10 +1,10 @@
 ---
 title: X/Twitter Front End Interview Questions
-sidebar_label: Twitter interview questions
+sidebar_label: Twitter
 description: 'Get X (Twitter) front end interview questions & coding challenges. Practice typeahead, tic-tac-toe problems & JavaScript concepts plus insider tips.'
 ---
 
-:::info Latest version on GreatFrontEnd
+:::info[Interviewing at other companies?]
 
 Find more company guides on [GreatFrontEnd](https://www.greatfrontend.com/interviews/company?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

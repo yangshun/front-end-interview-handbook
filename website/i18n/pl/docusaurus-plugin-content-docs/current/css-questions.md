@@ -6,6 +6,8 @@ Odpowiedzi do [Front-end Job Interview Questions - CSS Questions](https://github
 
 import TOCInline from '@theme/TOCInline';
 
+import authors from '@site/blog/authors.json';
+
 <TOCInline toc={toc} />
 
 ### Czym jest specyficzność selektora CSS i jak działa?
@@ -47,7 +49,7 @@ Właściwość `clear` CSS może być użyta do pozycjonowania poniżej element�
 
 Jeśli element nadrzędny zawiera wyłącznie elementy pływające, jego wysokość zostanie zwinięta do zera. Można to naprawić, usuwając float za pływającymi elementami w kontenerze, ale przed zamknięciem kontenera.
 
-Hack `.clearfix` używa sprytnego CSS [pseudo selektora](#describe-pseudo-elements-and-discuss-what-they-are-used-for) (`:after`) do czyszczenia float'ów. Zamiast ustawiać przepełnienie dla elementu nadrzędnego, stosuje się do niego dodatkową klasę `clearfix`. Następnie stosuje ten CSS:
+Hack `.clearfix` używa sprytnego CSS [pseudo selektora](#opisz-pseudoelementy-i-omów-do-czego-służą) (`:after`) do czyszczenia float'ów. Zamiast ustawiać przepełnienie dla elementu nadrzędnego, stosuje się do niego dodatkową klasę `clearfix`. Następnie stosuje ten CSS:
 
 ```css
 .clearfix:after {
@@ -75,7 +77,11 @@ Kontekst stosu to element zawierający zestaw warstw. W lokalnym kontekście sto
 
 Każdy kontekst stosu jest samowystarczalny - po ułożeniu zawartości elementu cały element jest rozpatrywany w kolejności stosu nadrzędnego kontekstu stosu. Kilka właściwości CSS wyzwala nowy kontekst stosu, taki jak `opacity` mniejszy niż 1, `filter` który nie jest `none`, oraz `transform` który nie jest `none`.
 
-_Uwaga: To, co dokładnie kwalifikuje element do utworzenia kontekstu stosu, znajduje się w tym długim zestawie [reguł](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context#The_stacking_context)._
+:::note[Uwaga]
+
+To, co dokładnie kwalifikuje element do utworzenia kontekstu stosu, znajduje się w tym długim zestawie [reguł](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context#The_stacking_context).
+
+:::
 
 ###### Bibliografia
 
@@ -269,7 +275,7 @@ Użycie `@font-face` i zdefiniowanie `font-family` dla różnych `font-weight`.
 
 ### Wyjaśnij, w jaki sposób przeglądarka określa, które elementy pasują do selektora CSS.
 
-Ta część jest związana z powyższą na temat [pisania wydajnego CSS](#what-are-some-of-the-gotchas-for-writing-efficient-css). Przeglądarki dopasowują selektory od skrajnie prawej (key selector) do lewej. Przeglądarki odfiltrowują elementy w DOM zgodnie z key selector i przesuwają w górę jego elementy nadrzędne, aby ustalić dopasowania. Im krótsza długość łańcucha selektora, tym szybciej przeglądarka może ustalić, czy ten element pasuje do selektora.
+Ta część jest związana z powyższą na temat [pisania wydajnego CSS](#jakie-są-tricki-do-pisania-wydajnego-css). Przeglądarki dopasowują selektory od skrajnie prawej (key selector) do lewej. Przeglądarki odfiltrowują elementy w DOM zgodnie z key selector i przesuwają w górę jego elementy nadrzędne, aby ustalić dopasowania. Im krótsza długość łańcucha selektora, tym szybciej przeglądarka może ustalić, czy ten element pasuje do selektora.
 
 Na przykład ten selektor `p span`, przeglądarka najpierw znajduje wszystkie elementy `<span>` i przemierza jego rodzica aż do roota, aby znaleźć element `<p>`. Dla konkretnego `<span>`, jak tylko znajdzie `<p>`, wie że `<span>` dopasowane i może zatrzymać dopasowanie.
 
@@ -496,4 +502,4 @@ Kiedy używasz `translate ()`, element nadal zajmuje swoją pierwotną przestrze
 
 ---
 
-Stworzone przez [@yangshun](https://github.com/yangshun) polska wersja od [@mbiesiad](https://github.com/mbiesiad)
+Stworzone przez <a href={authors.yangshun.url}>@yangshun</a> polska wersja od [@mbiesiad](https://github.com/mbiesiad)

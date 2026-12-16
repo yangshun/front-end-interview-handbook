@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "Pahina {page} ng {totalPages}"
+  }
+}

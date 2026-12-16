@@ -1,5 +1,6 @@
 ---
 title: When You Should Prefer Map Over Object In JavaScript
+description: How key types and insertion order affect your choice of data structure, with benchmarks for adding, iterating over, and deleting entries.
 slug: javascript-object-vs-map
 author: Zhenghao He
 author_title: Engineering Manager at Robinhood, ex-Amazon

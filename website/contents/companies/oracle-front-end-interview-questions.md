@@ -1,10 +1,10 @@
 ---
 title: Oracle Front End Interview Questions
-sidebar_label: Oracle interview questions
+sidebar_label: Oracle
 description: Oracle front end interview questions with real SDE-3 experience. DSA, JavaScript, React, system design & behavioral rounds. Insider tips included.
 ---
 
-:::info Latest version on GreatFrontEnd
+:::info[Interviewing at other companies?]
 
 Find more company guides on [GreatFrontEnd](https://www.greatfrontend.com/interviews/company?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

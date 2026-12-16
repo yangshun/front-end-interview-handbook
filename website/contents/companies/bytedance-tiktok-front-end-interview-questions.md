@@ -1,6 +1,6 @@
 ---
 title: ByteDance/TikTok Front End Interview Questions
-sidebar_label: ByteDance/TikTok interview questions
+sidebar_label: ByteDance/TikTok
 description: ByteDance and TikTok frontend interview experiences with JavaScript utilities, UI coding, algorithms, and project discussions.
 ---
 
@@ -25,6 +25,7 @@ ByteDance and TikTok candidates have encountered algorithms, JavaScript utilitie
 - Implement a `compose` middleware function so that async middlewares like Koa-style `f1`, `f2`, `f3` (each calling `next()`) execute in the correct nested order.
   - [Practice question](https://www.greatfrontend.com/questions/javascript/middlewares?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Paid)
 - React-like VDOM but instead of creating DOM nodes, output an HTML string given an input object with `type` and `attributes`.
+  - [Practice question](https://www.greatfrontend.com/questions/javascript/html-serializer?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - JavaScript quiz: given a list of Promises with console statements, determine the order they will print.
 
 ## User interface coding questions
@@ -52,8 +53,10 @@ ByteDance and TikTok candidates have encountered algorithms, JavaScript utilitie
 - Given a list of points, find out if any four of them form a square. Return 'true' if possible, else 'false'.
   - Examples: `[[0, 0], [2, 0], [1, 1], [0, -1], [-1, -1], [0, 2], [0, 1], [1,0]]` -> `true`
 - Check for balanced brackets in a string.
+  - [Practice question](https://www.greatfrontend.com/questions/algo/array-balanced-brackets?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Given two nodes, return the section of the tree between these two nodes.
 - Find the islands in a grid of land and sea.
+  - [Practice question](https://www.greatfrontend.com/questions/algo/grid-count-islands?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 
 _Source: [Glassdoor ByteDance Front End Developer Interview Questions](https://www.glassdoor.sg/Interview/ByteDance-Front-End-Developer-Interview-Questions-EI_IE1624196.0,9_KO10,29.htm)_
 

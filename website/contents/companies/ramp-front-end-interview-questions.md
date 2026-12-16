@@ -1,6 +1,6 @@
 ---
 title: Ramp Front End Interview Questions
-sidebar_label: Ramp interview questions
+sidebar_label: Ramp
 description: Ramp frontend interview experiences with Wordle, calendar CRUD, React debugging, and related practice questions.
 ---
 

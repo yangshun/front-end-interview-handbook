@@ -1,6 +1,6 @@
 ---
 title: Stripe Front End Interview Questions
-sidebar_label: Stripe interview questions
+sidebar_label: Stripe
 description: Stripe frontend and full-stack interview experiences covering validation, debugging, API integration, and system design.
 ---
 

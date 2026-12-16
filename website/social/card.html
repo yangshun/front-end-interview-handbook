@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Front End Interview Handbook social card</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      #card {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <svg
+      id="card"
+      xmlns="http://www.w3.org/2000/svg"
+      width="1200"
+      height="630"
+      viewBox="0 0 1200 630">
+      <style>
+        @font-face {
+          font-family: 'Mona Sans';
+          src: url('../node_modules/@fontsource-variable/mona-sans/files/mona-sans-latin-wght-normal.woff2');
+          font-weight: 200 900;
+        }
+        #card {
+          color-scheme: light;
+          font-family: 'Mona Sans', sans-serif;
+        }
+        #card text {
+          fill: #252239;
+        }
+        #brand {
+          font-size: 31px;
+          font-weight: 755;
+          letter-spacing: -0.038em;
+        }
+        #edition {
+          font-size: 26px;
+          font-weight: 770;
+          letter-spacing: 0.085em;
+        }
+        #headline {
+          font-weight: 790;
+          letter-spacing: -0.052em;
+        }
+        #domain {
+          font-size: 28px;
+          font-weight: 690;
+          letter-spacing: -0.026em;
+        }
+      </style>
+      <image id="background" href="highlighter.svg" width="1200" height="630" />
+      <g id="brand">
+        <image
+          href="../static/img/logo.svg"
+          x="61"
+          y="44"
+          width="83"
+          height="67" />
+        <text x="154" y="89">Front End Interview Handbook</text>
+      </g>
+      <g id="edition" transform="translate(75 87)" display="none">
+        <path d="M0 12H340" stroke="#ff6200" stroke-width="6" />
+        <text>OFFICIAL 2027 EDITION</text>
+      </g>
+      <g id="headline" transform="translate(70 314)">
+        <path id="marker" fill="#ffdf4a" />
+        <text>JavaScript</text>
+        <text>coding</text>
+        <text>questions</text>
+      </g>
+      <image
+        id="illustration"
+        href="../static/img/chapters/javascript-utility-function.svg"
+        x="705"
+        y="90"
+        width="452"
+        height="441" />
+      <g id="badge" display="none" transform="translate(810 451) rotate(-9)">
+        <rect x="-49" y="-47" width="110" height="110" rx="28" fill="#262339" />
+        <rect
+          x="-55"
+          y="-55"
+          width="110"
+          height="110"
+          rx="28"
+          fill="white"
+          stroke="#262339"
+          stroke-width="5" />
+        <image
+          href="../static/img/companies/google.svg"
+          x="-36"
+          y="-36"
+          width="72"
+          height="72" />
+      </g>
+      <text id="domain" x="73" y="565">frontendinterviewhandbook.com</text>
+    </svg>
+    <script>
+      // Measure real glyphs after Mona Sans loads. Keep the title clear of the
+      // brand, domain and illustration, even with non-Latin fallback fonts.
+      async function fitTitle() {
+        const title = document.getElementById('headline');
+        const lines = [...title.querySelectorAll('text')];
+        await document.fonts.load('790 100px "Mona Sans"');
+        await document.fonts.ready;
+        const leading = ['ja-JP', 'kr', 'zh-CN'].includes(
+          document.documentElement.lang,
+        )
+          ? 1.15
+          : 0.985;
+        const width = 598;
+        const height = 343;
+        title.setAttribute('font-size', 100);
+        const widest = Math.max(
+          ...lines.map((line) => line.getComputedTextLength()),
+        );
+        const size = Math.floor(
+          Math.min(
+            111,
+            height / (1 + leading * (lines.length - 1)),
+            (width * 100) / widest,
+          ),
+        );
+        title.setAttribute('font-size', size);
+        const top = size * (0.325 - (leading * (lines.length - 1)) / 2);
+        lines.forEach((line, index) =>
+          line.setAttribute('y', (top + index * size * leading).toFixed(2)),
+        );
+
+        const last = lines.at(-1);
+        const end = Math.round(last.getComputedTextLength()) + 10;
+        const y = Number(last.getAttribute('y'));
+        document
+          .getElementById('marker')
+          .setAttribute(
+            'd',
+            `M-6 ${Math.round(y - size * 0.2)}L${end} ${Math.round(y - size * 0.33)}l-7 ${Math.round(size * 0.21)} 9 ${Math.round(size * 0.16)}L-9 ${Math.round(y + size * 0.16)}l6 ${Math.round(-size * 0.2)}Z`,
+          );
+        if (
+          size < 48 ||
+          lines.some((line) => line.getComputedTextLength() > width + 1)
+        ) {
+          throw new Error(
+            'Adjust the line breaks for ' +
+              lines.map((line) => line.textContent).join(' '),
+          );
+        }
+      }
+      window.ready = fitTitle();
+    </script>
+  </body>
+</html>

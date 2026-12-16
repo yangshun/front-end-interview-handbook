@@ -35,8 +35,10 @@ Test the readability and formatting of your resume using [OpenResume, a free res
 
 ### 3. The plain text file test
 
-Simply copy the content from your resume and paste it into a plain text document. Make edits if:
+Copy the text from your exported resume into a plain text editor.
 
-- There are points missing from your original resume
-- Characters are displaying incorrectly in plain text
-- Sections are disorganized
+:::tip[Check the reading order]
+
+Can you still tell which dates, job title, and accomplishments belong to each employer? Look for missing bullets, garbled characters, or sections that have run together.
+
+:::

@@ -69,9 +69,7 @@ API design for applications will refer to the HTTP/network API parameters and th
 
 ### Optimization and deep dives
 
-With the architectural basics of the application covered, we can dive into specific areas which the application might need special attention to. Note that there almost definitely won't be enough time to cover every area, and not every area will be very relevant to the component at hand.
-
-Showing knowledge about these areas and being able to dive deep into them are traits of senior developers.
+Once you've outlined the architecture, choose which of these areas deserve the most interview time.
 
 - User experience (UX)
 - Performance
@@ -79,6 +77,12 @@ Showing knowledge about these areas and being able to dive deep into them are tr
 - Internationalization (i18n)
 - Multi-device support
 - Security
+
+:::tip[Choose a problem specific to the app]
+
+For a video call, walk through what happens when one participant loses their connection. What do the other participants see, and how does the disconnected person rejoin the call?
+
+:::
 
 ## Helpful articles
 

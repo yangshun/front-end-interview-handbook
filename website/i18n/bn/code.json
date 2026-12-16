@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "{totalPages} পৃষ্ঠার মধ্যে {page} নম্বর পৃষ্ঠা"
+  }
+}

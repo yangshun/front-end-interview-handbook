@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "Страница {page} из {totalPages}"
+  }
+}

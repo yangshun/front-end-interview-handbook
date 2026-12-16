@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <g stroke="#272339" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 88Q13 39 55 30l11 30Q34 57 7 88Z" fill="#ff799d"/>
+    <path d="M7 88Q19 49 56 40l10 20Q34 57 7 88Z" fill="#ffb531"/>
+    <path d="M7 88Q23 57 59 50l7 10Q34 57 7 88Z" fill="#fff1a6"/>
+    <g transform="rotate(12 59 38)">
+      <defs>
+        <path id="star" d="M56 10q3-6 6 0l8 16 18 3q6 1 2 6L77 48l3 18q1 6-5 3L59 60 43 69q-6 3-5-3l3-18-13-13q-4-5 2-6l18-3Z"/>
+      </defs>
+      <use href="#star" x="4" y="4" fill="#272339"/>
+      <use href="#star" fill="#ffda27"/>
+      <path d="M43 34l9-1 6-12" stroke="white" stroke-width="4"/>
+    </g>
+    <path d="M15 10q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11Z" fill="#71e6c4" stroke-width="2.2"/>
+    <path d="M49 76q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8Z" fill="#bb9aff" stroke-width="2.2"/>
+    <path d="m82 20 6-6m-13 1 2-7m7 53 7 3"/>
+  </g>
+</svg>

@@ -95,7 +95,11 @@ Todas as tecnologias mencionadas são mecanismos de armazenamento de valor-chave
 | Capacidade (por domínio) | 4kb | 5MB | 5MB |
 | Acessibilidade | Qualquer janela | Qualquer janela | A mesma aba |
 
-_Nota: Se o usuário decide apagar os dados de navegação através de qualquer mecanismo disponibilizado pelo navegador, isso irá apagar qualquer `cookie`,` localStorage` ou `sessionStorage` armazenada. É importante ter isso em mente ao projetar para persistência local, especialmente quando se compara com alternativas como o armazenamento do lado do servidor em uma base de dados ou algo semelhante (que obviamente irá persistir independentemente das ações do usuário) ._
+:::note[Nota]
+
+Se o usuário decide apagar os dados de navegação através de qualquer mecanismo disponibilizado pelo navegador, isso irá apagar qualquer `cookie`, `localStorage` ou `sessionStorage` armazenada. É importante ter isso em mente ao projetar para persistência local, especialmente quando se compara com alternativas como o armazenamento do lado do servidor em uma base de dados ou algo semelhante (que obviamente irá persistir independentemente das ações do usuário).
+
+:::
 
 ###### Referências
 

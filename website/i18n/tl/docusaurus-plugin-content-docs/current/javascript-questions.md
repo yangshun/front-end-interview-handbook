@@ -570,7 +570,7 @@ I would not advise you to write the above during interviews though. Just stick w
 
 Every script has access to the global scope, and if everyone is using the global namespace to define their own variables, there will bound to be collisions. Use the module pattern (IIFEs) to encapsulate your variables within a local namespace.
 
-[[↑] Back to top](#js-questions)
+[[↑] Back to top](#)
 
 ### Bakit mo gagamitin ang isang bagay tulad ng `load` na kaganapan? Mayroon bang mga di-bentahe ang kaganapang ito? May alam ka bang anumang mga alternatibo, at bakit mo gagamitin ang mga ito?
 

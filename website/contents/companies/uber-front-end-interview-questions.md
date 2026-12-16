@@ -1,6 +1,6 @@
 ---
 title: Uber Front End Interview Questions
-sidebar_label: Uber interview questions
+sidebar_label: Uber
 description: Uber frontend interview experiences with async queues, batching, React components, and system design.
 ---
 

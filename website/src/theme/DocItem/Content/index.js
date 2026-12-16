@@ -1,47 +1,95 @@
 import React from 'react';
-import clsx from 'clsx';
-import { ThemeClassNames } from '@docusaurus/theme-common';
+import { MDXProvider } from '@mdx-js/react';
 import { useDoc } from '@docusaurus/theme-common/internal';
-import Heading from '@theme/Heading';
-import MDXContent from '@theme/MDXContent';
-/**
- Title can be declared inside md content or declared through
- front matter and added manually. To make both cases consistent,
- the added title is added under the same div.markdown block
- See https://github.com/facebook/docusaurus/pull/4882#issuecomment-853021120
+import Link from '@docusaurus/Link';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import MDXComponents from '@theme/MDXComponents';
+import authors from '@site/blog/authors.json';
+import { repositoryUrl } from '@site/src/data/links';
+import { getGuide } from '@site/src/data/workbook';
+import { ChapterHeading } from '@site/src/components/workbook/chapter';
+import {
+  Challenge,
+  ReadButton,
+  Review,
+} from '@site/src/components/workbook/review';
+import {
+  PaidLabel,
+  PracticeRow,
+  WorkbookQuestion,
+  WorkbookCheck,
+  QuizTools,
+} from '@site/src/components/workbook/questions';
+import styles from './styles.module.css';
 
- We render a "synthetic title" if:
- - user doesn't ask to hide it with front matter
- - the markdown content does not already contain a top-level h1 heading
-*/
-function useSyntheticTitle() {
-  const { metadata, frontMatter, contentTitle } = useDoc();
-  const shouldRender =
-    !frontMatter.hide_title && typeof contentTitle === 'undefined';
-  if (!shouldRender) {
-    return null;
-  }
-  return metadata.title;
-}
-export default function DocItemContent({ children }) {
-  const syntheticTitle = useSyntheticTitle();
+const components = {
+  ...MDXComponents,
+  PaidLabel,
+  PracticeRow,
+  QuizTools,
+  Challenge,
+  WorkbookCheck,
+  WorkbookQuestion,
+};
+
+function ChapterDetails() {
+  const { metadata } = useDoc();
+  const { lastUpdatedAt, lastUpdatedBy, formattedLastUpdatedAt } = metadata;
   return (
-    <div className={clsx(ThemeClassNames.docs.docMarkdown, 'markdown')}>
-      {syntheticTitle && (
-        <header>
-          <Heading as="h1">{syntheticTitle}</Heading>
-        </header>
+    <div className={styles.details}>
+      <span className={styles.byline}>
+        <Link className="book-link" href={authors.yangshun.url}>
+          <img
+            src={useBaseUrl('img/authors/yangshun.webp')}
+            width={26}
+            height={26}
+            alt=""
+          />
+          {authors.yangshun.name}
+        </Link>{' '}
+        and{' '}
+        <Link
+          className="book-link"
+          href={`${repositoryUrl}/graphs/contributors`}>
+          contributors
+        </Link>
+      </span>
+      {lastUpdatedAt && formattedLastUpdatedAt && (
+        <time
+          dateTime={new Date(lastUpdatedAt * 1000).toISOString()}
+          title={lastUpdatedBy && `Last updated by ${lastUpdatedBy}`}>
+          Updated {formattedLastUpdatedAt}
+        </time>
       )}
-      <div className="margin-bottom--lg">
-        <iframe
-          src="https://ghbtns.com/github-btn.html?user=yangshun&amp;repo=front-end-interview-handbook&amp;type=star&amp;count=true&amp;size=large"
-          frameBorder={0}
-          width={160}
-          height={30}
-          title="GitHub Stars"
-        />
-      </div>
-      <MDXContent>{children}</MDXContent>
+      <ReadButton />
     </div>
+  );
+}
+
+export default function DocItemContent({ children, mobileToc }) {
+  const { metadata, frontMatter, contentTitle } = useDoc();
+  const { i18n } = useDocusaurusContext();
+  const guide = getGuide(metadata.id);
+  const art = frontMatter.sidebar_custom_props;
+  const title = (i18n.currentLocale === 'en' && guide?.title) || metadata.title;
+  return (
+    <>
+      {!frontMatter.hide_title && contentTitle === undefined && (
+        <ChapterHeading
+          title={title}
+          permalink={metadata.permalink}
+          illustration={art?.illustration}
+          logo={art?.logo}
+          minutes={frontMatter.readingMinutes}
+        />
+      )}
+      <ChapterDetails />
+      {mobileToc}
+      <div className="theme-doc-markdown book-prose markdown">
+        <MDXProvider components={components}>{children}</MDXProvider>
+      </div>
+      <Review guide={guide} />
+    </>
   );
 }

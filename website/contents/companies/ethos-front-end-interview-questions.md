@@ -1,6 +1,6 @@
 ---
 title: Ethos Front End Interview Questions
-sidebar_label: Ethos interview questions
+sidebar_label: Ethos
 description: Ethos frontend and full-stack interview experience with React debugging, overlapping intervals, system design, and project discussions.
 ---
 
@@ -23,7 +23,13 @@ Local filtering and record editing can be rehearsed with [Users Database](https:
 
 - Given medication records with start and end dates, find the maximum number of overlapping intervals on a day.
 
-The same overlap-counting idea appears in [Minimum Meeting Rooms Needed](https://www.greatfrontend.com/questions/algo/intervals-minimum-meeting-rooms?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook). Check the endpoint rules: a room can be reused when a meeting ends, whereas a date-range task may include the end date. Touching intervals can therefore produce different answers.
+The same overlap-counting idea appears in [Minimum Meeting Rooms Needed](https://www.greatfrontend.com/questions/algo/intervals-minimum-meeting-rooms?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
+
+:::warning[Do the endpoints overlap?]
+
+A room is free the moment a meeting ends. For date ranges, ask whether the end date counts. If it does, a record ending on Monday and one starting on Monday overlap for a day.
+
+:::
 
 ## System design questions
 

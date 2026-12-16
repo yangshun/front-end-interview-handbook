@@ -1,6 +1,6 @@
 ---
 title: Netflix Front End Interview Questions
-sidebar_label: Netflix interview questions
+sidebar_label: Netflix
 description: Netflix interview experiences covering JavaScript and React, system design, domain knowledge, and project or manager discussions.
 ---
 

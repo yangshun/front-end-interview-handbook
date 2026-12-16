@@ -1,10 +1,10 @@
 ---
 title: Squarespace Front End Interview Questions
-sidebar_label: Squarespace interview questions
+sidebar_label: Squarespace
 description: Squarespace front end interview guide with real candidate experience. Bug-fix vanilla JS tech screen, Kanban board system design.
 ---
 
-:::info Latest version on GreatFrontEnd
+:::info[Interviewing at other companies?]
 
 Find more company guides on [GreatFrontEnd](https://www.greatfrontend.com/interviews/company?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

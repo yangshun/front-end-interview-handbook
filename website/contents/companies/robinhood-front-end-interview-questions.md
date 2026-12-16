@@ -1,6 +1,6 @@
 ---
 title: Robinhood Front End Interview Questions
-sidebar_label: Robinhood interview questions
+sidebar_label: Robinhood
 description: Robinhood front end interview guide with real candidate experience. Event emitter 3-stage phone screen exercise.
 ---
 

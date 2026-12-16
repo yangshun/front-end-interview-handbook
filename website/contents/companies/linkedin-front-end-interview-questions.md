@@ -1,6 +1,6 @@
 ---
 title: LinkedIn Front End Interview Questions
-sidebar_label: LinkedIn interview questions
+sidebar_label: LinkedIn
 description: 'LinkedIn front end interview questions: JavaScript coding, UI components, algorithms & quiz questions. Real candidate experiences & insider tips.'
 ---
 
@@ -32,7 +32,9 @@ LinkedIn experiences span JavaScript fundamentals, UI implementation, algorithms
 - Difference between CSS `padding` and `margin`.
   - [Read answer](https://www.greatfrontend.com/questions/quiz/explain-your-understanding-of-the-box-model-and-how-you-would-tell-the-browser-in-css-to-render-your-layout-in-different-box-models?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)
 - Difference between promise and callback?
+  - [Read answer](https://www.greatfrontend.com/questions/quiz/what-are-the-pros-and-cons-of-using-promises-instead-of-callbacks?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Difference between event bubbling and capturing?
+  - [Read answer](https://www.greatfrontend.com/questions/quiz/explain-the-event-phases-in-a-browser?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Difference between callback and closure in JavaScript?
 - What are the advantages of using preprocessors? e.g. Sass, Stylus, Less.
   - [Read answer](https://www.greatfrontend.com/questions/quiz/what-are-the-advantages-disadvantages-of-using-css-preprocessors?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)

@@ -1,6 +1,6 @@
 ---
 title: Google Front End Interview Questions
-sidebar_label: Google interview questions
+sidebar_label: Google
 description: 'Complete Google front end interview guide: JavaScript coding, UI components, system design & DSA. Practice questions for L4-L6 roles.'
 ---
 
@@ -12,7 +12,11 @@ Explore round details, preparation advice, and related practice in [GreatFrontEn
 
 Google candidates have encountered both algorithm-heavy loops and rounds dedicated to browser implementation. Rehearse general problem solving in JavaScript alongside UI work, and use the current invitation to decide the balance.
 
-The saved preparation documents below are historical references. They discuss JavaScript, DOM behavior, web security, and browser performance, but their tooling and round details may be outdated. Google's former interview-preparation URL now redirects to its [careers resources page](https://www.google.com/about/careers/applications/buildyourfuture/resources/); request role-specific instructions from your recruiter.
+:::note[These PDFs are archived guides]
+
+The JavaScript, DOM, web security, and performance topics are useful for practice, but the tools and round formats may have changed. Check [Google's careers resources](https://www.google.com/about/careers/applications/buildyourfuture/resources/) and ask your recruiter for instructions specific to your role.
+
+:::
 
 - [Front End or Mobile Software Engineers (saved PDF)](/guides/google-front-end-guide.pdf)
 - [Front End/Mobile Software Engineers (older saved PDF)](/guides/google-front-end-guide-old.pdf)
@@ -39,6 +43,7 @@ The saved preparation documents below are historical references. They discuss Ja
   - [Practice question](https://www.greatfrontend.com/questions/user-interface/tic-tac-toe?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Free)
 - Implement a color swatch component. Follow-up: add a slider control.
 - Implement nested checkboxes (when the parent is checked, children are checked and vice versa. Use `<input type="checkbox">`). Similar to [Indeterminate checkboxes](https://css-tricks.com/indeterminate-checkboxes/).
+  - [Practice question](https://www.greatfrontend.com/questions/user-interface/nested-checkboxes?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Design a webpage which can auto load new posts when you reach the bottom of the page by using JavaScript. You may use AJAX and JavaScript event listeners.
 - Write a UI using HTML, CSS, JavaScript that allows users to enter the number of rows and columns in text input fields within a form and renders a table.
   - [Practice question](https://www.greatfrontend.com/questions/user-interface/generate-table?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) (Paid)

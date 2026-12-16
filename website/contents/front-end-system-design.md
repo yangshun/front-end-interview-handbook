@@ -67,7 +67,13 @@ How to approach system design questions for applications and UI components can d
 
 ## Things you would not have to do (probably)
 
-Because front end system design interviews focus on front end, you probably do not have to:
+:::note[Clarify the scope]
+
+Before diving into backend design, ask your interviewer, “Should I design the server too, or can I assume the API already exists?”
+
+:::
+
+In a front end interview, you can usually skip these tasks unless the interviewer asks about them.
 
 - Design a database schema
 - Discuss which kind of database to use (SQL vs NoSQL)

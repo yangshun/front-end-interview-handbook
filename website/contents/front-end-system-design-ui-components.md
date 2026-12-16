@@ -72,8 +72,13 @@ Deciding what data to put in state is essential to doing well for this portion. 
 
 - State is allowed to change over time during the lifecycle of the component, typically as a result of user interactions.
 - Each component should maintain its own independent state which allows **multiple instances** of the component to coexist on a single page. The state of a component instance should not affect the state of another instance.
-- Components are easier to reason about (read/understand) the fewer the fields there are in the state. We should strive to reduce the amount of state needed. If a component uses a value which can be derived from another piece of state, then that value should most likely not be part of the state. For example if your component is rendering a list of items and you want to display a message when there are no items to render, there shouldn't be an additional `isEmpty` state because it can be derived from the length of the `items`.
 - If a component has multiple subcomponents, it'll be best if it's possible to consolidate the state within the top level and the rest of the components are pure and stateless.
+
+:::warning[Avoid storing derived state]
+
+If you store `isEmpty` separately from `items`, the two can disagree when someone removes the last item. Calculate `isEmpty` from `items.length === 0` when rendering.
+
+:::
 
 ### Interface definition (API)
 

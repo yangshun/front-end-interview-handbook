@@ -1,151 +1,107 @@
-/* The secret sauce that enables gradient rotation. NOTE: does not work in all browsers. https://caniuse.com/?search=%40property */
-@property --border-angle-1 {
-  syntax: '<angle>';
-  inherits: true;
-  initial-value: 0deg;
-}
-
-@property --border-angle-2 {
-  syntax: '<angle>';
-  inherits: true;
-  initial-value: 90deg;
-}
-
-@property --border-angle-3 {
-  syntax: '<angle>';
-  inherits: true;
-  initial-value: 180deg;
-}
-
-:root {
-  --color-one: #a07cfe;
-  --color-two: #fe8fb5;
-  --color-three: #ffbe7b;
-  --background: #fff;
-  --foreground: #18181b;
-  --border-size: 1.5px;
-  --border-radius: 0.75rem;
-}
-
-[data-theme='dark'] {
-  --background: #18181b;
-  --foreground: #fff;
-}
-
-@keyframes rotateBackground {
-  to {
-    --border-angle-1: 360deg;
-  }
-}
-
-@keyframes rotateBackground2 {
-  to {
-    --border-angle-2: -270deg;
-  }
-}
-
-@keyframes rotateBackground3 {
-  to {
-    --border-angle-3: 540deg;
-  }
-}
-
-.container {
-  --border-angle-1: 0deg;
-  --border-angle-2: 90deg;
-  --border-angle-3: 180deg;
-
-  background-color: #111;
-  border: 1px solid #eee;
-  color: inherit;
-  font-size: calc(0.8rem + 4vmin);
-  font-family: inherit;
-  padding: var(--border-size);
+.card {
+  container-type: inline-size;
   display: flex;
-  border-radius: var(--border-radius);
-  background-color: transparent;
-  position: relative;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 clamp(0.625rem, 1.1vw, 0.875rem) 0.875rem;
+  border-radius: 1rem;
+  background: #f0ebff;
+  color: var(--ifm-font-color-base);
+  text-align: center;
 }
 
-.container::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background-image:
-    conic-gradient(
-      from var(--border-angle-1) at 10% 15%,
-      transparent,
-      var(--color-one) 10%,
-      transparent 30%,
-      transparent
-    ),
-    conic-gradient(
-      from var(--border-angle-2) at 70% 60%,
-      transparent,
-      var(--color-two) 10%,
-      transparent 60%,
-      transparent
-    ),
-    conic-gradient(
-      from var(--border-angle-3) at 50% 20%,
-      transparent,
-      var(--color-three) 10%,
-      transparent 50%,
-      transparent
-    );
-  animation:
-    rotateBackground 3s linear infinite,
-    rotateBackground2 8s linear infinite,
-    rotateBackground3 13s linear infinite;
-  z-index: -1;
+:global(html[data-theme='dark']) .card {
+  background: #342d49;
 }
 
-.container:hover {
-  text-decoration: none;
+.card > img {
+  width: min(100%, 7.75rem);
+  height: auto;
+  margin: -0.75rem 0 0.375rem;
 }
 
-.container > * {
-  background: var(--background);
-  padding: 0.75rem;
-  border-radius: calc(var(--border-radius) - var(--border-size));
-  color: var(--foreground);
+.resume {
+  background: #ffebdb;
 }
 
-[data-theme^='dark'] .container {
-  border: 0;
+:global(html[data-theme='dark']) .resume {
+  background: #422e2b;
 }
 
-.backgroundRed {
-  --color-one: rgb(248, 7, 89);
-  --color-two: rgb(188, 78, 156);
-  --color-three: rgb(243, 115, 53);
+.resume > img {
+  width: min(100%, 9.5rem);
+  margin: -0.875rem 0 0.375rem;
 }
 
 .title {
-  color: var(--ifm-color-content);
-  display: block;
-  font-size: 0.8rem;
-  font-weight: 600;
-  margin-bottom: 0.1rem;
+  font-size: clamp(0.8125rem, 12cqi, 1.125rem);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
 }
 
-.tagline {
-  color: var(--ifm-color-content-secondary);
-  font-size: 0.75rem;
-  margin-bottom: 0;
+.copy {
+  margin: 0.375rem 0 0.75rem;
+  color: var(--ifm-color-emphasis-800);
+  font-size: clamp(0.8125rem, 10cqi, 0.875rem);
+  line-height: 1.4;
+  text-wrap: balance;
 }
 
-.tagline strong,
-.tagline u {
-  color: var(--ifm-color-content);
-  font-weight: 500;
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  align-self: stretch;
+  min-height: 2.375rem;
+  padding: 0.375rem;
+  border: 2px solid var(--handbook-ink);
+  border-radius: 0.625rem;
+  background: var(--handbook-orange);
+  box-shadow: 2px 2px 0 var(--handbook-ink);
+  color: var(--handbook-ink);
+  font-size: clamp(0.75rem, 10cqi, 0.875rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
 }
 
-[data-theme='dark'] .tagline {
-  color: #a1a1aa;
+.action svg {
+  flex: none;
+  font-size: 1.25em;
 }
 
-.logo {
-  width: 96px;
+.card:is(:hover, :focus-visible) {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.card:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: -3px;
+  box-shadow: inset 0 0 0 3px var(--ifm-color-primary);
+}
+
+.card:is(:hover, :focus-visible) .action {
+  background: var(--ifm-color-primary-light);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .action {
+    transition:
+      transform 125ms,
+      box-shadow 125ms;
+  }
+
+  .card:hover .action {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--handbook-ink);
+  }
+
+  .card:active .action {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+  }
 }

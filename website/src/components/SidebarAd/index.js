@@ -1,67 +1,68 @@
 import React from 'react';
-import BrowserOnly from '@docusaurus/BrowserOnly';
-
-import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import { useLocation } from '@docusaurus/router';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import { RiArrowRightUpLine } from 'react-icons/ri';
 
 import styles from './styles.module.css';
 
 function FAANGTechLeads({ position }) {
   return (
-    <a
-      className={clsx(styles.container, styles.backgroundRed)}
+    <Link
+      className={`${styles.card} ${styles.resume}`}
       href={`https://www.faangtechleads.com?utm_source=techinterviewhandbook&utm_medium=referral&utm_content=${position}&aff=1e80c401fe7e2`}
-      target="_blank"
       rel="noopener"
       onClick={() => {
-        window.gtag('event', `faangtechleads.${position}.click`);
+        window.gtag?.('event', `faangtechleads.${position}.click`);
       }}>
-      <p className={styles.tagline}>
-        <span className={styles.title}>Craft the perfect resume for FAANG</span>
-        Save time crafting your resume with FAANG Tech Leads'{' '}
-        <u>FAANG-quality resume templates and examples</u> which have helped
-        many Software Engineers get interviews at top Bay Area companies. Grab
-        them now for a <u>whopping 70% off</u>!
-      </p>
-    </a>
+      <img
+        src={useBaseUrl('img/resume-templates.svg')}
+        width={188}
+        height={94}
+        alt=""
+      />
+      <span className={styles.title}>Build your resume</span>
+      <span className={styles.copy}>
+        Start with real examples from FAANG Tech Leads.
+      </span>
+      <span className={styles.action}>
+        View templates <RiArrowRightUpLine aria-hidden="true" />
+      </span>
+    </Link>
   );
 }
 
 function GreatFrontEnd({ position }) {
   return (
-    <a
-      className={clsx(styles.container)}
+    <Link
+      className={styles.card}
       href={`https://www.greatfrontend.com?utm_source=frontendinterviewhandbook&utm_medium=referral&utm_content=${position}&gnrs=frontendinterviewhandbook`}
-      target="_blank"
       rel="noopener"
       onClick={() => {
-        window.gtag('event', `greatfrontend.${position}.click`);
+        window.gtag?.('event', `greatfrontend.${position}.click`);
       }}>
-      <div className={styles.tagline}>
-        <span className={styles.title}>
-          Navigate front end interviews easily with GreatFrontEnd
-        </span>
-        Meet the front end interview prep platform built by{' '}
-        <u>ex-FAANG senior engineers</u> to make your life much easier
-      </div>
-    </a>
+      <img
+        src={useBaseUrl('img/practice.svg')}
+        width={188}
+        height={88}
+        alt=""
+      />
+      <span className={styles.title}>Practice on GreatFrontEnd</span>
+      <span className={styles.copy}>
+        Compare your code with expert solutions.
+      </span>
+      <span className={styles.action}>
+        Start coding <RiArrowRightUpLine aria-hidden="true" />
+      </span>
+    </Link>
   );
 }
 
-export default React.memo(function SidebarAd({ position }) {
-  // Because the SSR and client output can differ and hydration doesn't patch attribute differences,
-  // we'll render this on the browser only.
-  return (
-    <BrowserOnly>
-      {() => {
-        const path = window.location.pathname;
-        // Ugly hack to show conditional sidebar content.
-
-        if (path.includes('resume')) {
-          return <FAANGTechLeads key={Math.random()} position={position} />;
-        }
-
-        return <GreatFrontEnd position={position} />;
-      }}
-    </BrowserOnly>
+export default function SidebarAd({ position }) {
+  const { pathname } = useLocation();
+  return pathname.includes('resume') ? (
+    <FAANGTechLeads position={position} />
+  ) : (
+    <GreatFrontEnd position={position} />
   );
-});
+}

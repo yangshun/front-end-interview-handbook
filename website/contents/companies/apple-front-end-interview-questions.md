@@ -1,6 +1,6 @@
 ---
 title: Apple Front End Interview Questions
-sidebar_label: Apple interview questions
+sidebar_label: Apple
 description: Apple frontend interview experiences with JavaScript, React, CSS layouts, and team-specific full-stack discussions.
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Harvey Front End Interview Questions
-sidebar_label: Harvey interview questions
+sidebar_label: Harvey
 description: Harvey interview experiences covering spreadsheet UI coding, product code review, document chat, offline-first design, and project discussions.
 ---
 

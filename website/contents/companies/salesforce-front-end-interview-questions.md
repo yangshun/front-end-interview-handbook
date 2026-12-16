@@ -1,10 +1,10 @@
 ---
 title: Salesforce Front End Interview Questions
-sidebar_label: Salesforce interview questions
+sidebar_label: Salesforce
 description: 'Salesforce front end developer interview questions: coding challenges, JavaScript quiz on event loop, closures, CSS positioning. Real experiences & tips.'
 ---
 
-:::info Latest version on GreatFrontEnd
+:::info[Interviewing at other companies?]
 
 Find more company guides on [GreatFrontEnd](https://www.greatfrontend.com/interviews/company?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

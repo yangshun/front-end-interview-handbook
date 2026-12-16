@@ -13,6 +13,26 @@ export default defineConfig({
   },
   lint: {
     ignorePatterns: generatedIgnores,
+    overrides: [
+      {
+        files: ['website/src/**/*.{js,jsx,ts,tsx}'],
+        plugins: ['unicorn', 'typescript', 'oxc', 'react'],
+        rules: {
+          'react/forbid-elements': [
+            'error',
+            {
+              forbid: [
+                {
+                  element: 'a',
+                  message:
+                    'Use @docusaurus/Link so external links open in a new tab.',
+                },
+              ],
+            },
+          ],
+        },
+      },
+    ],
     options: {
       typeAware: false,
       typeCheck: false,

@@ -7,19 +7,23 @@
     "start": "docusaurus start",
     "dev": "docusaurus start",
     "build": "docusaurus build",
+    "social": "node social/generate.mjs",
+    "social:check": "node social/check.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy"
   },
   "dependencies": {
-    "@docusaurus/theme-common": "3.1.1",
     "@docusaurus/core": "3.1.1",
     "@docusaurus/plugin-client-redirects": "3.1.1",
     "@docusaurus/preset-classic": "3.1.1",
+    "@docusaurus/theme-common": "3.1.1",
+    "@fontsource-variable/mona-sans": "5.3.0",
     "@mdx-js/react": "3.1.1",
     "clsx": "2.1.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "react-icons": "5.3.0"
+    "react-icons": "5.3.0",
+    "reading-time": "1.5.0"
   },
   "browserslist": {
     "production": [
@@ -32,5 +36,9 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "cheerio": "1.0.0-rc.12",
+    "playwright-core": "1.58.2"
   }
 }

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="none">
+  <g stroke="#272339" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(8 78 72)">
+      <rect x="46" y="18" width="70" height="118" rx="13" fill="#272339"/>
+      <rect x="42" y="13" width="70" height="118" rx="13" fill="#272339"/>
+      <rect x="48" y="19" width="58" height="106" rx="9" fill="#baa6ff"/>
+      <rect x="67" y="23" width="20" height="4" rx="2" fill="#272339" stroke="none"/>
+      <path d="M49 90 105 51v64q0 9-8 9H57q-8 0-8-9Z" fill="#8362ec" stroke="none"/>
+      <path d="M69 48 93 64 69 80Z" fill="#fff"/>
+      <path d="M57 105h35m-35 9h23" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="rotate(-10 39 91)">
+      <path d="M46 107V72l22-5" stroke="#272339" stroke-width="10"/>
+      <path d="M46 107V72l22-5" stroke="#6bdeb7" stroke-width="5"/>
+      <ellipse cx="36" cy="109" rx="12" ry="9" fill="#6bdeb7"/>
+    </g>
+    <g transform="rotate(9 119 86)">
+      <g transform="translate(120 87)">
+        <path d="M0 17-17 1C-30-13-9-25 0-12 9-25 30-13 17 1Z" fill="#ff6487"/>
+      </g>
+    </g>
+    <path d="M24 29q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11Z" fill="#ffda27" stroke-width="2.1"/>
+    <g transform="rotate(4 131 39)">
+      <path d="M131 39l5-9m2 16 10-4m-26-5-1-8"/>
+    </g>
+    <path d="M124 114q1 8 7 9-6 1-7 9-1-8-7-9 6-1 7-9Z" fill="#6bdeb7" stroke-width="2.1"/>
+  </g>
+</svg>

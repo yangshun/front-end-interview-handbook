@@ -6,6 +6,8 @@ Odpowiedzi do [Front-end Job Interview Questions - HTML Questions](https://githu
 
 import TOCInline from '@theme/TOCInline';
 
+import authors from '@site/blog/authors.json';
+
 <TOCInline toc={toc} />
 
 ### Co robi DOCTYPE?
@@ -92,7 +94,11 @@ Wszystkie wyżej wymienione technologie są kluczowymi mechanizmami przechowywan
 | Capacity (per domain) | 4kb | 5MB | 5MB |
 | Accessibility | Any window | Any window | Same tab |
 
-_Uwaga: Jeśli użytkownik zdecyduje się wyczyścić dane przeglądania za pomocą dowolnego mechanizmu zapewnianego przez przeglądarkę, spowoduje to usunięcie dowolnego zebranego `cookie`, `localStorage`, czy `sessionStorage`. Należy o tym pamiętać przy projektowaniu pod kątem trwałości lokalnej, zwłaszcza w porównaniu z alternatywami, takimi jak przechowywanie po stronie serwera w bazie danych lub podobnym (które oczywiście będzie się utrzymywać pomimo działań użytkownika)._
+:::note[Uwaga]
+
+Jeśli użytkownik zdecyduje się wyczyścić dane przeglądania za pomocą dowolnego mechanizmu zapewnianego przez przeglądarkę, spowoduje to usunięcie dowolnego zebranego `cookie`, `localStorage`, czy `sessionStorage`. Należy o tym pamiętać przy projektowaniu pod kątem trwałości lokalnej, zwłaszcza w porównaniu z alternatywami, takimi jak przechowywanie po stronie serwera w bazie danych lub podobnym (które oczywiście będzie się utrzymywać pomimo działań użytkownika).
+
+:::
 
 ###### Bibliografia
 
@@ -178,4 +184,4 @@ Tak, Pug (formalnie Jade), ERB, Slim, Handlebars, Jinja, Liquid, żeby wymienić
 
 ---
 
-Stworzone przez [@yangshun](https://github.com/yangshun) polska wersja od [@mbiesiad](https://github.com/mbiesiad)
+Stworzone przez <a href={authors.yangshun.url}>@yangshun</a> polska wersja od [@mbiesiad](https://github.com/mbiesiad)

@@ -5,6 +5,7 @@
 /build
 
 # generated files
+/social/generated
 .docusaurus
 .cache-loader
 

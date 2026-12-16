@@ -1,0 +1,5 @@
+{
+  "blog.paginator.pageCount": {
+    "message": "Página {page} de {totalPages}"
+  }
+}

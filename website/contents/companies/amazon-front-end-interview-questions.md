@@ -1,6 +1,6 @@
 ---
 title: Amazon Front End Interview Questions
-sidebar_label: Amazon interview questions
+sidebar_label: Amazon
 description: Complete Amazon front end developer interview guide with coding questions, system design, Leadership Principles, and insider tips from candidates.
 ---
 
@@ -66,14 +66,20 @@ This round assesses your ability to design scalable and performant front end app
 
 Amazon heavily emphasizes its [16 Leadership Principles](https://www.amazon.jobs/content/en/our-workplace/leadership-principles). A significant portion of the interview will focus on how you've demonstrated these principles in past roles, as "past behavior is the best predictor of future success."
 
-**The STAR Method is crucial.** For every behavioral question, structure your answer using the STAR method:
+Use the STAR method to structure your answer.
 
 - **Situation**: Describe the context of the situation.
 - **Task**: Explain the task or challenge you faced.
 - **Action**: Detail the specific actions _you_ took to address the task.
 - **Result**: Describe the positive outcome of your actions, ideally with quantifiable metrics.
 
-**Key Leadership Principles to focus on (and have 2-3 strong STAR examples for each):**
+:::tip[Prepare for a follow-up on each principle]
+
+Think of two or three stories you could use for each Leadership Principle. For Ownership, be ready to explain what you took responsibility for, who else was involved, and how you followed through.
+
+:::
+
+**Leadership Principles**
 
 - Customer Obsession
 - Ownership

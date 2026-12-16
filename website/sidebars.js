@@ -1,9 +1,10 @@
 module.exports = {
   root: [
-    'introduction',
+    { type: 'doc', id: 'introduction', className: 'chapter-intro' },
     {
       type: 'category',
-      label: 'Coding interview',
+      label: 'Coding interviews',
+      className: 'chapter-coding',
       collapsed: false,
       items: [
         'javascript-utility-function',
@@ -13,7 +14,8 @@ module.exports = {
     },
     {
       type: 'category',
-      label: 'Quiz/trivia interview',
+      label: 'Quiz questions',
+      className: 'chapter-quiz',
       items: [
         'trivia',
         'javascript-questions',
@@ -23,7 +25,8 @@ module.exports = {
     },
     {
       type: 'category',
-      label: 'System design interview',
+      label: 'System design',
+      className: 'chapter-design',
       collapsed: false,
       items: [
         'front-end-system-design',
@@ -31,15 +34,20 @@ module.exports = {
         'front-end-system-design-applications',
       ],
     },
-    'behavioral',
-    'resume',
+    { type: 'doc', id: 'behavioral', className: 'chapter-behavioral' },
+    { type: 'doc', id: 'resume', className: 'chapter-resume' },
     {
       type: 'category',
-      label: 'Interview questions 🔥',
-      collapsed: false,
+      label: 'Company guides',
+      className: 'chapter-companies',
+      customProps: {
+        illustration: 'img/chapters/company-interview-questions.svg',
+      },
+      collapsed: true,
       link: {
         type: 'generated-index',
         title: 'Company interview questions',
+        image: '/social/company-interview-questions.png',
         slug: '/company-interview-questions',
       },
       items: [

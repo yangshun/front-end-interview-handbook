@@ -1,6 +1,6 @@
 ---
 title: Pinterest Front End Interview Questions
-sidebar_label: Pinterest interview questions
+sidebar_label: Pinterest
 description: Get insider Pinterest front end interview tips from real candidates. Covers React coding, system design, algorithms & behavioral rounds.
 ---
 
@@ -15,6 +15,7 @@ Pinterest's onsite is typically 1 Algo round, 1 Frontend Coding (React), 1 Front
 ## JavaScript coding questions
 
 - "Can you win" — variant of LeetCode Jump Game I/II. Medium-level DSA, you should be able to solve 2 in 20-30 minutes.
+  - [Practice Jump Game I](https://www.greatfrontend.com/questions/algo/array-reachable-end?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 - Given an array of integers like `[1,2,0,4,3]` and a starting index, return `true` if you can reach a `0` value. Each value is how many steps left/right you can move (you must take exactly that many). Wrap around from end to start when you run out of room. Solve recursively with visited-index tracking, then convert to an iterative queue-based solution as a follow-up.
 - Given a stream of comments, detect inappropriate language. Requires a trie data structure.
 

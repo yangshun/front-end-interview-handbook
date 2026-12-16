@@ -1,6 +1,6 @@
 ---
 title: Atlassian Front End Interview Questions
-sidebar_label: Atlassian interview questions
+sidebar_label: Atlassian
 ---
 
 :::info Latest version on GreatFrontEnd

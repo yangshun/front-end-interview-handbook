@@ -1,6 +1,6 @@
 ---
 title: Roblox Front End Interview Questions
-sidebar_label: Roblox interview questions
+sidebar_label: Roblox
 description: Roblox frontend interview experiences spanning JavaScript utilities, UI coding, algorithms, and notification or photo-sharing system design.
 ---
 
@@ -17,6 +17,7 @@ Requesting frontend questions at Roblox does not rule out an algorithm round lat
 - Flatten nested arrays, including a follow-up without recursion.
 - Build a memory-card game or a traffic light.
 - Implement a custom Promise class or process records from logs.
+  - [Practice implementing a Promise](https://www.greatfrontend.com/questions/javascript/promise?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook)
 
 Recursive array handling can be practiced with [Flatten](https://www.greatfrontend.com/questions/javascript/flatten?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook), followed by an iterative version. For component state, the [Memory Game](https://www.greatfrontend.com/questions/user-interface/memory-game?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) exercise combines selection, matching, and reset behavior. Timed transitions are isolated in [Traffic Light](https://www.greatfrontend.com/questions/user-interface/traffic-light?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook).
 

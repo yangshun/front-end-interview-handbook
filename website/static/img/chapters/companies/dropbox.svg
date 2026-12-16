@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" fill="none">
+  <g stroke="#272339" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(4 5)">
+      <path d="M32 68 79 45l49 23v45L80 134l-48-21Z" fill="#272339"/>
+    </g>
+    <path d="M32 68 79 45l49 23v45L80 134l-48-21Z" fill="#73c2ff"/>
+    <path d="M32 68 79 45l49 23-48 22Z" fill="#378bf8"/>
+    <path d="M80 90v44l48-21V68Z" fill="#378bf8"/>
+    <path d="M32 68 13 53l48-23 18 15 17-16 49 23-17 16-49-23Z" fill="#b4e1ff"/>
+    <g transform="rotate(-12 69 59)">
+      <rect x="48" y="21" width="54" height="58" rx="4" fill="#272339"/>
+      <rect x="46" y="18" width="54" height="58" rx="4" fill="#fff"/>
+      <path d="M57 32h29m-29 11h19" stroke="#8362ec" stroke-width="4"/>
+    </g>
+    <g transform="rotate(11 101 63)">
+      <rect x="80" y="45" width="44" height="39" rx="4" fill="#272339"/>
+      <rect x="78" y="42" width="44" height="39" rx="4" fill="#a5efd7"/>
+      <circle cx="90" cy="53" r="5" fill="#ffda27"/>
+      <path d="M78 74 89 62l9 7 12-13 12 12v13H78Z" fill="#32c792"/>
+    </g>
+    <path d="M32 68 80 90l-19 16-47-22ZM80 90l48-22 18 16-48 22Z" fill="#b4e1ff"/>
+    <path d="M129 13q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11Z" fill="#ffda27" stroke-width="2.1"/>
+    <g transform="rotate(-40 27 30)">
+      <path d="M27 30l5-9m2 16 10-4m-26-5-1-8"/>
+    </g>
+  </g>
+</svg>

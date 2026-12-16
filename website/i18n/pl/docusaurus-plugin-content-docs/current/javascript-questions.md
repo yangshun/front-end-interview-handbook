@@ -6,6 +6,8 @@ Odpowiedzi do [Front-end Job Interview Questions - JS Questions](https://github.
 
 import TOCInline from '@theme/TOCInline';
 
+import authors from '@site/blog/authors.json';
+
 <TOCInline toc={toc} />
 
 ### Wyjaśnij delegowanie zdarzeń
@@ -486,7 +488,11 @@ Należy jednak pamiętać o potencjalnym XSS w powyższym podejściu, ponieważ 
 
 Hoisting to termin używany do wyjaśnienia zachowania deklaracji zmiennych w kodzie. Zmienne zadeklarowane lub zainicjowane słowem kluczowym `var` będą miały swoją deklarację "przeniesioną" na górę zakresu na poziomie modułu/funkcji, który nazywamy windowaniem. Jednak tylko deklaracja jest windowana, przydział (jeśli taki istnieje) pozostanie tam, gdzie jest.
 
+:::note[Uwaga]
+
 Zauważ, że deklaracja nie została faktycznie przeniesiona - silnik JavaScript analizuje deklaracje podczas kompilacji i dowiaduje się o deklaracjach i ich zakresach. Po prostu łatwiej jest zrozumieć to zachowanie, wizualizując deklaracje jako podnoszone na szczyt ich zakresu. Wyjaśnijmy kilka przykładów.
+
+:::
 
 ```js
 console.log(foo); // undefined
@@ -1424,4 +1430,4 @@ Statyczne elementy klasy (właściwości / metody) nie są powiązane z konkretn
 
 ---
 
-Stworzone przez [@yangshun](https://github.com/yangshun) polska wersja od [@mbiesiad](https://github.com/mbiesiad)
+Stworzone przez <a href={authors.yangshun.url}>@yangshun</a> polska wersja od [@mbiesiad](https://github.com/mbiesiad)
