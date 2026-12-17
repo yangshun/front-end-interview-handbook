@@ -261,6 +261,11 @@ html[data-theme='dark'] .topicArrow {
 
 .home .companies h2 {
   margin-bottom: 0;
+}
+
+.author,
+.home .companies h2,
+.involved h2 {
   scroll-margin-top: calc(var(--ifm-navbar-height) + 2rem);
 }
 
@@ -350,24 +355,27 @@ html[data-theme='dark'] .topicArrow {
   gap: var(--practice-padding);
   margin-top: var(--section-gap);
   scroll-margin-top: calc(var(--ifm-navbar-height) + 2rem);
-  padding: var(--practice-padding);
+  padding: 1.5rem 1.5rem 1.5rem var(--practice-padding);
   border-radius: 1.25rem;
   background: var(--paper);
 }
 
+.author h2,
 .practice h2,
-.about h2 {
+.involved h2 {
   margin-bottom: 1rem;
 }
 
+.author p,
 .practice p,
-.about p {
+.involved p {
   color: var(--ifm-color-emphasis-800);
   font-size: 1.0625rem;
   text-wrap: pretty;
 }
 
-.practice a {
+.practice a:global(.button),
+.involved a:global(.button) {
   margin-top: 0.5rem;
 }
 
@@ -480,17 +488,26 @@ html[data-theme='dark'] .stats > div::before {
   color: var(--muted);
 }
 
-.aboutBand {
+.author,
+.involved {
   background: var(--paper);
   padding-block: var(--section-gap);
 }
 
-.about {
+.author {
+  margin-bottom: var(--section-gap);
+}
+
+.author .container {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 3rem;
   max-width: 56rem;
-  align-items: start;
+  align-items: center;
+}
+
+.author p:last-child {
+  margin-bottom: 0;
 }
 
 .portrait {
@@ -522,8 +539,13 @@ html[data-theme='dark'] .stats > div::before {
   height: auto;
 }
 
-.about :global(.button) {
-  margin-top: 0.5rem;
+.involved .container {
+  max-width: 44rem;
+  text-align: center;
+}
+
+.involved p {
+  text-wrap: balance;
 }
 
 @media (max-width: 1099px) {
@@ -551,6 +573,7 @@ html[data-theme='dark'] .stats > div::before {
   .practice {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
+    padding: var(--practice-padding);
   }
 
   .quotes {
@@ -612,10 +635,14 @@ html[data-theme='dark'] .stats > div::before {
     margin-bottom: 1rem;
   }
 
-  .about {
+  .author .container {
     gap: 1.5rem;
     grid-template-columns: 1fr;
-    justify-items: start;
+    justify-items: center;
+  }
+
+  .author h2 {
+    text-align: center;
   }
 
   .portrait {
@@ -676,8 +703,9 @@ html[data-theme='dark'] .stats > div::before {
     padding-inline: 0.75rem;
   }
 
+  .author p,
   .practice p,
-  .about p {
+  .involved p {
     font-size: 1rem;
   }
 

@@ -17,7 +17,7 @@ import GitHubButton, {
   useGitHubStars,
 } from '@site/src/components/github-stars';
 import { PracticeVideo } from '@site/src/components/practice-demo';
-import { repositoryUrl, xUrl } from '@site/src/data/links';
+import { discordUrl, repositoryUrl, xUrl } from '@site/src/data/links';
 import successStories from '@site/src/data/successStories';
 
 const firstCommitUrl = `${repositoryUrl}/commit/08425beacb0e92de37d59aee247c070b95864007`;
@@ -73,10 +73,11 @@ export default function Home() {
         <HeroSection />
         <HandbookStats companyGuideCount={companyGuideCount} />
         <TopicsSection />
+        <AuthorSection />
         <CompaniesSection count={companyGuideCount} />
         <GreatFrontEndSection />
         <SuccessStoriesSection />
-        <AboutSection />
+        <GetInvolvedSection />
       </main>
     </Layout>
   );
@@ -215,6 +216,43 @@ function TopicsSection() {
   );
 }
 
+function AuthorSection() {
+  return (
+    <section id="about" className={styles.author} aria-labelledby="author">
+      <div className={styles.container}>
+        <div className={styles.portrait}>
+          <img
+            alt={author.name}
+            src={useBaseUrl('img/authors/yangshun.webp')}
+            width={160}
+            height={160}
+            loading="lazy"
+          />
+        </div>
+        <div>
+          <h2 id="author">
+            Meet the <span className={styles.highlight}>author</span>
+          </h2>
+          <p>
+            Hi, I’m <Link href={author.url}>{author.name}</Link>, a former staff
+            engineer at Meta.
+          </p>
+          <p>
+            I couldn’t find detailed answers to{' '}
+            <Link href="https://github.com/h5bp/Front-end-Developer-Interview-Questions">
+              H5BP’s front end interview questions
+            </Link>
+            , so I wrote my own and published the{' '}
+            <Link href={firstCommitUrl}>first&nbsp;edition</Link> in January
+            2018. We’ve since added the company guides below using questions
+            candidates shared with us.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 const companies = [
   { name: 'Google', example: 'Traverse the DOM' },
   { name: 'Meta', example: 'Design a news feed' },
@@ -343,45 +381,26 @@ function SuccessStoriesSection() {
   );
 }
 
-function AboutSection() {
+function GetInvolvedSection() {
   return (
-    <section className={styles.aboutBand} aria-labelledby="about">
-      <div className={clsx(styles.container, styles.about)}>
-        <div className={styles.portrait}>
-          <img
-            alt={author.name}
-            src={useBaseUrl('img/authors/yangshun.webp')}
-            width={160}
-            height={160}
-            loading="lazy"
-          />
-        </div>
-        <div>
-          <h2 id="about">About the handbook</h2>
-          <p>
-            <Link href={author.url}>{author.name}</Link>, a former staff
-            engineer at Meta, published the{' '}
-            <Link href={firstCommitUrl}>first edition</Link> in January 2018. It
-            began as a collection of answers to{' '}
-            <Link href="https://github.com/h5bp/Front-end-Developer-Interview-Questions">
-              H5BP’s Front-end Developer Interview Questions
-            </Link>
-            .
-          </p>
-          <p>
-            Today, <Link href={publisher.url}>{publisher.name}</Link> and{' '}
-            <Link href={`${repositoryUrl}/graphs/contributors`}>
-              open-source contributors
-            </Link>{' '}
-            maintain the handbook, adding interview guides and questions shared
-            by candidates.
-          </p>
-          <Link
-            className="button button--primary button--lg"
-            to="/introduction">
-            Start reading <RiArrowRightLine aria-hidden="true" />
+    <section className={styles.involved} aria-labelledby="get-involved">
+      <div className={styles.container}>
+        <h2 id="get-involved">Get involved</h2>
+        <p>
+          <Link href={publisher.url}>{publisher.name}</Link> and{' '}
+          <Link href={`${repositoryUrl}/graphs/contributors`}>
+            open-source contributors
+          </Link>{' '}
+          keep the handbook up to date. Join us on{' '}
+          <Link href={discordUrl}>Discord</Link> or{' '}
+          <Link href={`${repositoryUrl}/blob/main/CONTRIBUTING.md`}>
+            improve an answer on GitHub
           </Link>
-        </div>
+          .
+        </p>
+        <Link className="button button--primary button--lg" to="/introduction">
+          Start reading <RiArrowRightLine aria-hidden="true" />
+        </Link>
       </div>
     </section>
   );
