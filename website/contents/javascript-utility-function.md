@@ -45,11 +45,12 @@ Advanced questions are usually given to more senior candidates and expect around
 
 ## Where to practice
 
-<div class="video-container">
-    <video class='gfe-webm' autoPlay muted loop>
-        <source src="/gfe-features.webm" type="video/webm" />
-    </video>
-</div>
+<PracticeDemo
+  name="flatten"
+  title="Flatten"
+  question="javascript/flatten"
+  caption="Fix the failing test for nested arrays, then compare two recursive solutions."
+/>
 
 These questions and many others are available on [GreatFrontEnd](https://www.greatfrontend.com?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook). Apart from a [huge question bank of coding questions](https://www.greatfrontend.com/questions?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) that you can filter by frameworks, languages, and topics, each question also comes with automated test cases and an official solution authored by ex-FAANG senior engineers.
 

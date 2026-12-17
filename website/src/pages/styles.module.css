@@ -343,18 +343,16 @@ html[data-theme='dark'] .topicArrow {
 }
 
 .practice {
+  --practice-padding: clamp(1.75rem, 4vw, 3.5rem);
   display: grid;
   grid-template-columns: 45fr minmax(0, 55fr);
   align-items: center;
-  overflow: hidden;
-  border-radius: 1.25rem;
+  gap: var(--practice-padding);
   margin-top: var(--section-gap);
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 2rem);
+  padding: var(--practice-padding);
+  border-radius: 1.25rem;
   background: var(--paper);
-}
-
-.practice > div {
-  padding: clamp(1.75rem, 4vw, 3.5rem);
-  padding-right: 0;
 }
 
 .practice h2,
@@ -371,19 +369,6 @@ html[data-theme='dark'] .topicArrow {
 
 .practice a {
   margin-top: 0.5rem;
-}
-
-.workspace {
-  display: block;
-  width: 140%;
-  max-width: none;
-  height: auto;
-  /* Show the top of the workspace, above the fade in the source screenshot. */
-  aspect-ratio: 4 / 1;
-  object-fit: cover;
-  object-position: left top;
-  align-self: end;
-  margin-top: 2rem;
 }
 
 .stats {
@@ -565,16 +550,7 @@ html[data-theme='dark'] .stats > div::before {
 @media (max-width: 900px) {
   .practice {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .practice > div {
-    padding-right: 1.75rem;
-    padding-bottom: 0;
-  }
-
-  .workspace {
-    width: 130%;
-    margin-left: 3%;
+    gap: 1.5rem;
   }
 
   .quotes {
@@ -692,8 +668,8 @@ html[data-theme='dark'] .stats > div::before {
     display: none;
   }
 
-  .practice > div {
-    padding: 1.5rem 1.25rem 0;
+  .practice {
+    padding: 1.5rem 1.25rem;
   }
 
   .practice a:global(.button) {

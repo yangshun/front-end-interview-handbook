@@ -441,15 +441,3 @@ a.button > svg {
   bottom: 1px;
   height: 5px;
 }
-
-video.gfe-webm {
-  width: 80%;
-  height: auto;
-}
-
-.video-container {
-  margin: 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}

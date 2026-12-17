@@ -2,7 +2,6 @@ import React from 'react';
 import clsx from 'clsx';
 import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
-import ThemedImage from '@theme/ThemedImage';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Link from '@docusaurus/Link';
@@ -17,6 +16,7 @@ import authors from '@site/blog/authors.json';
 import GitHubButton, {
   useGitHubStars,
 } from '@site/src/components/github-stars';
+import { PracticeVideo } from '@site/src/components/practice-demo';
 import { repositoryUrl, xUrl } from '@site/src/data/links';
 import successStories from '@site/src/data/successStories';
 
@@ -280,10 +280,13 @@ function CompaniesSection({ count }) {
 function GreatFrontEndSection() {
   return (
     <section
+      id="practice"
       className={clsx(styles.container, styles.practice)}
-      aria-labelledby="practice">
+      aria-labelledby="practice-heading">
       <div>
-        <h2 id="practice">Ready to put your knowledge into practice?</h2>
+        <h2 id="practice-heading">
+          Ready to put your knowledge into practice?
+        </h2>
         <p>
           Write code in your browser, run automated tests, and compare your
           approach with solutions from experienced interviewers.
@@ -298,16 +301,10 @@ function GreatFrontEndSection() {
           Practice on GreatFrontEnd <RiArrowRightUpLine aria-hidden="true" />
         </Link>
       </div>
-      <ThemedImage
-        className={styles.workspace}
-        alt="GreatFrontEnd practice workspace with an Array.prototype.reduce question and JavaScript editor"
-        sources={{
-          light: useBaseUrl('img/greatfrontend-workspace-light.webp'),
-          dark: useBaseUrl('img/greatfrontend-workspace-dark.webp'),
-        }}
-        width={1356}
-        height={744}
-        loading="lazy"
+      <PracticeVideo
+        label="Solving Debounce in JavaScript on GreatFrontEnd, running both tests, and comparing code with the official solution"
+        poster="img/greatfrontend-practice.webp"
+        src="greatfrontend-practice.mp4"
       />
     </section>
   );

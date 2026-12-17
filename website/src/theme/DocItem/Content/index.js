@@ -8,6 +8,7 @@ import MDXComponents from '@theme/MDXComponents';
 import authors from '@site/blog/authors.json';
 import { repositoryUrl } from '@site/src/data/links';
 import { getGuide } from '@site/src/data/workbook';
+import { PracticeDemo } from '@site/src/components/practice-demo';
 import { ChapterHeading } from '@site/src/components/workbook/chapter';
 import {
   Challenge,
@@ -26,6 +27,7 @@ import styles from './styles.module.css';
 const components = {
   ...MDXComponents,
   PaidLabel,
+  PracticeDemo,
   PracticeRow,
   QuizTools,
   Challenge,

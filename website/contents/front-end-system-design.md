@@ -61,6 +61,13 @@ This framework is called **RADIO** because it is made up of the first character 
 - **<u>I</u>nterface definition (API)**: Define the interface (API) between components in the product, functionality of each API, their parameters and responses
 - **<u>O</u>ptimizations and deep dive**: Discuss about possible optimization opportunities and specific areas of interest when building the product
 
+<PracticeDemo
+  name="autocomplete"
+  title="Autocomplete"
+  question="system-design/autocomplete"
+  caption="Explore the architecture and check what each component does."
+/>
+
 The RADIO framework is also helpful when working on new front end projects at work, especially when writing technical design documents. It's not limited to front end; the framework can also be applied to back end systems.
 
 How to approach system design questions for applications and UI components can differ significantly, and we'll go through them in more detail in subsequent sections.

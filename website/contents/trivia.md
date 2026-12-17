@@ -40,6 +40,13 @@ Pick a library you used on a real project and explain what made it a good fit. T
 
 ## Where to practice
 
+<PracticeDemo
+  name="box-model"
+  title="the CSS quiz"
+  question="quiz/explain-your-understanding-of-the-box-model-and-how-you-would-tell-the-browser-in-css-to-render-your-layout-in-different-box-models"
+  caption="Compare the two box models, then check your width calculation."
+/>
+
 If you're looking for free questions to practice, try [GreatFrontEnd](https://www.greatfrontend.com?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook), which has a [huge bank of free questions](https://www.greatfrontend.com/questions/quiz?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook). Each question also comes with a solution authored by me.
 
 ## Common questions

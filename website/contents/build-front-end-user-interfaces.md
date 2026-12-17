@@ -22,11 +22,12 @@ Companies that ask such questions usually ask candidates to code in one of these
 
 ## Where to practice
 
-<div class="video-container">
-    <video class='gfe-webm' autoPlay muted loop>
-        <source src="/gfe-features.webm" type="video/webm" />
-    </video>
-</div>
+<PracticeDemo
+  name="tabs"
+  title="Tabs"
+  question="user-interface/tabs"
+  caption="Test two independent tab groups, then compare your UI with the solution."
+/>
 
 These questions and many others are available on [GreatFrontEnd](https://www.greatfrontend.com?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook). Apart from a [huge question bank of coding questions](https://www.greatfrontend.com/questions?utm_source=frontendinterviewhandbook&utm_medium=referral&gnrs=frontendinterviewhandbook) that you can filter by frameworks, languages, and topics, each question also comes with detailed test cases and an official solution authored by ex-FAANG senior engineers.
 
