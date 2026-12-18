@@ -1,3 +1,8 @@
+.count {
+  --number-flow-mask-height: 0.125em;
+  font-variant-numeric: tabular-nums;
+}
+
 .starCount {
   display: inline-flex;
   align-items: center;

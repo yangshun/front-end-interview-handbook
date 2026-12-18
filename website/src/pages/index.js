@@ -13,9 +13,7 @@ import {
 } from 'react-icons/ri';
 
 import authors from '@site/blog/authors.json';
-import GitHubButton, {
-  useGitHubStars,
-} from '@site/src/components/github-stars';
+import GitHubButton, { GitHubLink } from '@site/src/components/github-stars';
 import { PracticeVideo } from '@site/src/components/practice-demo';
 import { discordUrl, repositoryUrl, xUrl } from '@site/src/data/links';
 import successStories from '@site/src/data/successStories';
@@ -124,14 +122,12 @@ function HeroSection() {
 }
 
 function HandbookStats({ companyGuideCount }) {
-  const stars = useGitHubStars();
-
   return (
     <dl className={clsx(styles.container, styles.stats)}>
       <div className={styles.stars}>
         <dt>GitHub stars</dt>
         <dd>
-          <Link href={repositoryUrl}>{stars}</Link>
+          <GitHubLink countOnly />
         </dd>
       </div>
       <div className={styles.guides}>
