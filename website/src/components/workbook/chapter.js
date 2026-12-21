@@ -4,7 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import {
   useDocsSidebar,
   isActiveSidebarItem,
-} from '@docusaurus/theme-common/internal';
+} from '@docusaurus/plugin-content-docs/client';
 import { RiBuildingLine, RiTimeLine } from 'react-icons/ri';
 import Heading from '@theme/Heading';
 import GitHubButton from '@site/src/components/github-stars';

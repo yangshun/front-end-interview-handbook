@@ -1,5 +1,5 @@
 import React from 'react';
-import { useDocsSidebar } from '@docusaurus/theme-common/internal';
+import { useDocsSidebar } from '@docusaurus/plugin-content-docs/client';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { RiArrowRightLine, RiArrowLeftLine } from 'react-icons/ri';

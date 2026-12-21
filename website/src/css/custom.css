@@ -62,7 +62,7 @@ a:is(:hover, :focus-visible) {
   .theme-edit-this-page,
   .chapter-label a,
   .avatar__name a,
-  main :is(.book-prose, p, figcaption) a:not(.button, .hash-link)
+  main :is(.book-prose, p, figcaption) a:not(:is(.button, .hash-link))
 ) {
   color: var(--book-ink);
   font-weight: 620;
@@ -70,6 +70,13 @@ a:is(:hover, :focus-visible) {
   text-underline-offset: 0.22em;
   text-decoration-skip-ink: none;
   background-color: var(--link-tint-on-hover, transparent);
+}
+
+/* The outline repeats quiz heading markup inside its own link. */
+.table-of-contents .table-of-contents__link > .book-link {
+  color: var(--ifm-link-color);
+  font-weight: inherit;
+  text-decoration: none;
 }
 
 :is(.footer__link-item, .footer .book-link, .blog-masthead a, .blog-back) {
@@ -139,6 +146,10 @@ a:is(:hover, :focus-visible) {
 
 .navbar__logo {
   height: 2.5rem;
+}
+
+.navbar__logo img {
+  width: auto;
 }
 
 .navbar__title {
@@ -258,6 +269,15 @@ a:is(:hover, :focus-visible) {
   box-shadow: none;
   color: inherit;
   padding-bottom: 0;
+}
+
+/* Keep the Algolia attribution on one line beside the results count. */
+.search-page-wrapper .col--4 > span {
+  font-size: 0.75rem;
+  line-height: 1.65rem;
+  padding-bottom: 1px;
+  white-space: nowrap;
+  color: var(--ifm-font-color-base);
 }
 
 :is(a, button, summary):focus-visible,

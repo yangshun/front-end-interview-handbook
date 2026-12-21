@@ -2,18 +2,10 @@ import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import { PostLabel, usePostCover } from '@site/src/components/blog';
+import { PostDate, PostLabel, usePostCover } from '@site/src/components/blog';
 
 function PostPreview({ post, featured, heading: Heading }) {
-  const {
-    title,
-    permalink,
-    authors,
-    description,
-    date,
-    formattedDate,
-    readingTime,
-  } = post;
+  const { title, permalink, authors, description, date, readingTime } = post;
   const cover = usePostCover(post);
   const avatar = useBaseUrl(authors[0]?.imageURL);
   return (
@@ -42,9 +34,7 @@ function PostPreview({ post, featured, heading: Heading }) {
               {authors.map(({ name }) => name).join(', ')}
             </span>
           )}
-          <time itemProp="datePublished" dateTime={date}>
-            {formattedDate}
-          </time>
+          <PostDate date={date} itemProp="datePublished" />
         </div>
       </div>
     </article>

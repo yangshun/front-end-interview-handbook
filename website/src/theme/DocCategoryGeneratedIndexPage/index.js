@@ -1,10 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import {
-  PageMetadata,
-  ThemeClassNames,
-  useCurrentSidebarCategory,
-} from '@docusaurus/theme-common';
+import { PageMetadata, ThemeClassNames } from '@docusaurus/theme-common';
+import { useCurrentSidebarCategory } from '@docusaurus/plugin-content-docs/client';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import DocPaginator from '@theme/DocPaginator';
 import { ChapterLayout } from '@theme/DocItem/Layout';

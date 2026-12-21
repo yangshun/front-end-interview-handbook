@@ -1,5 +1,47 @@
 {
   "blog.paginator.pageCount": {
     "message": "Página {page} de {totalPages}"
+  },
+  "theme.NotFound.p2": {
+    "message": "Entre em contato com o proprietário do site que lhe trouxe para cá e lhe informe que o link está quebrado."
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Busca da documentação"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "Buscar"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "Digite sua busca aqui"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Nessa página"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Postagem mais nova"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Postagem mais antiga"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Uma postagem|{count} postagens"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} marcadas com \"{tagName}\""
+  },
+  "theme.common.editThisPage": {
+    "message": "Editar essa página"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Marcadores:"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Ver todas os Marcadores"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Marcadores"
   }
 }

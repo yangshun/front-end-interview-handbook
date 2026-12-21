@@ -1,5 +1,17 @@
 {
   "blog.paginator.pageCount": {
     "message": "{totalPages} পৃষ্ঠার মধ্যে {page} নম্বর পৃষ্ঠা"
+  },
+  "theme.SearchBar.label": {
+    "message": "সার্চ"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "ডকুমেন্টেশন অনুসন্ধান করুন"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "সার্চ"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "আপনার অনুসন্ধান এখানে টাইপ করুন"
   }
 }

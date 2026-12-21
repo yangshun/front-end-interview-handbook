@@ -1,5 +1,8 @@
 {
   "blog.paginator.pageCount": {
     "message": "Página {page} de {totalPages}"
+  },
+  "theme.NotFound.p2": {
+    "message": "Comuníquese con el dueño del sitio que lo vinculó a la URL original y hágale saber que su vínculo está roto."
   }
 }

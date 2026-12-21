@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { useDoc } from '@docusaurus/theme-common/internal';
+import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import { useLocation } from '@docusaurus/router';
 import { RiArrowDownSLine, RiLockLine } from 'react-icons/ri';
 import { useProgress, toggle } from './progress';

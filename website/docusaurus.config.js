@@ -3,7 +3,7 @@ const path = require('node:path');
 const { themes } = require('prism-react-renderer');
 const {
   default: ssrTemplate,
-} = require('@docusaurus/core/lib/webpack/templates/ssr.html.template');
+} = require('@docusaurus/core/lib/ssg/ssgTemplate.html');
 const readingTime = require('reading-time');
 const { root } = require('./sidebars');
 const links = require('./src/remark/links');
@@ -119,6 +119,8 @@ module.exports = {
       logo: {
         alt: `${handbookName} Logo`,
         src: 'img/logo.svg',
+        width: 200,
+        height: 160,
       },
       items: [
         { to: 'introduction', label: 'Start reading', position: 'left' },
@@ -253,6 +255,10 @@ module.exports = {
         },
         blog: {
           authorsMapPath: 'authors.json',
+          readingTime: ({ content }) => readingTime(content).minutes,
+          // Posts can specify their original byline. Listing cards use descriptions.
+          onInlineAuthors: 'ignore',
+          onUntruncatedBlogPosts: 'ignore',
           remarkPlugins: [links],
         },
         pages: { remarkPlugins: [links] },
@@ -264,6 +270,7 @@ module.exports = {
         },
         sitemap: {
           ignorePatterns: [
+            '**/blog/authors',
             '/blog/tags/javascript',
             'blog/tags/career',
             'blog/tags/map',

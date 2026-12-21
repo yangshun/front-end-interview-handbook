@@ -8,7 +8,7 @@ import TOCInline from '@theme/TOCInline';
 
 <TOCInline toc={toc} />
 
-### <a id="01">O que é a especificidade do seletor CSS e como funciona?</a>
+### <span id="01" className="book-link">O que é a especificidade do seletor CSS e como funciona?</span>
 
 O navegador determina quais estilos mostrar em um elemento, dependendo da especificidade das regras CSS. Presumimos que o navegador já determinou as regras que correspondem a um elemento específico. Entre as regras de correspondência, a especificidade, quatro valores separados por vírgulas, `a, b, c, d` são calculados para cada regra com base no seguinte:
 
@@ -28,7 +28,7 @@ Eu escreveria regras CSS com baixa especificidade para que possam ser facilmente
 - https://www.smashingmagazine.com/2007/07/css-specificity-things-you-should-know/
 - https://www.sitepoint.com/web-foundations/specificity/
 
-### <a id="02">Qual é a diferença entre "redefinir"/"resetting" e "normalizar"/"normalizing" o CSS? Qual você escolheria e porquê?</a>
+### <span id="02" className="book-link">Qual é a diferença entre "redefinir"/"resetting" e "normalizar"/"normalizing" o CSS? Qual você escolheria e porquê?</span>
 
 - <b>Redefinir</b> - Redefinir visa eliminar todos os estilos padrão do navegador nos elementos. Por exemplo: `margins, paddings, font-size` são todos redefinidos. Você terá que redeclarar o estilo dos elementos tipográficos comuns.
 - <b>Normalizar</b> - A normalização preserva estilos padrão úteis em vez de "desestilizar" tudo. Ele também corrige bugs para dependências comuns do navegador.
@@ -39,7 +39,7 @@ Eu escolheria redefinir quando tenho um design de site muito personalizado ou n�
 
 - https://stackoverflow.com/questions/6887336/what-is-the-difference-between-normalize-css-and-reset-css
 
-### <a id="03">Descreva `float` e como eles funcionam.</a>
+### <span id="03" className="book-link">Descreva `float` e como eles funcionam.</span>
 
 Float é uma propriedade de posicionamento CSS. Os elementos flutuantes permanecem como parte do fluxo da página e afetarão o posicionamento de outros elementos (por exemplo, o texto fluirá em torno dos elementos flutuantes), ao contrário dos elementos `position: absolute`, que são removidos do fluxo da página.
 
@@ -57,7 +57,7 @@ Como alternativa, atribua a propriedade `overflow: auto` ou `overflow: hidden` a
 
 - https://css-tricks.com/all-about-floats/
 
-### <a id="04">Descreva o z-index e como o contexto de empilhamento é formado.</a>
+### <span id="04" className="book-link">Descreva o z-index e como o contexto de empilhamento é formado.</span>
 
 A propriedade `z-index` em CSS controla a ordem de empilhamento vertical dos elementos que se sobrepõem. O `z-index` afeta apenas os elementos que possuem um valor `position` que não seja `static`.
 
@@ -79,7 +79,7 @@ O que exatamente qualifica um elemento para criar um contexto de empilhamento es
 - https://philipwalton.com/articles/what-no-one-told-you-about-z-index/
 - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context
 
-### <a id="05">Descreva o BFC (Block Formatting Context) e como ele funciona.</a>
+### <span id="05" className="book-link">Descreva o BFC (Block Formatting Context) e como ele funciona.</span>
 
 Um Block Formatting Context (BFC) é parte da renderização CSS visual de uma página da web na qual as caixas de bloco são dispostas. Floats, elementos com position absolute, `inline-block`, `table-cells`, `table-caption` e elementos com `overflow` diferente de `visible` (exceto quando esse valor foi propagado para a janela de visualização) estabelecem novos contextos de formatação de bloco.
 
@@ -101,7 +101,7 @@ Margens verticais entre caixas de nível de bloco adjacentes em um colapso BFC. 
 - https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Block_formatting_context
 - https://www.sitepoint.com/understanding-block-formatting-contexts-in-css/
 
-### <a id="06">Quais são as várias técnicas de limpeza e quais são apropriadas para qual contexto?</a>
+### <span id="06" className="book-link">Quais são as várias técnicas de limpeza e quais são apropriadas para qual contexto?</span>
 
 - `div` vazia, método - `<div style="clear: both;"></div>`.
 - Método Clearfix - Consulte a classe `.clearfix` acima.
@@ -109,7 +109,7 @@ Margens verticais entre caixas de nível de bloco adjacentes em um colapso BFC. 
 
 Em grandes projetos, eu escreveria uma classe utilitária `.clearfix` e a usaria nos lugares onde preciso. `overflow: hidden` pode cortar os filhos se os filhos forem mais altos do que os pais e não for muito ideal.
 
-### <a id="07">Explique os sprites CSS e como você os implementaria em uma página ou site.</a>
+### <span id="07" className="book-link">Explique os sprites CSS e como você os implementaria em uma página ou site.</span>
 
 Sprites CSS combinam várias imagens em uma única imagem maior. É uma técnica comumente usada para ícones (o Gmail usa). Como implementar:
 
